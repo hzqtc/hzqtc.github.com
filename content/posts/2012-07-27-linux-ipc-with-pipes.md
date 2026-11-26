@@ -1,13 +1,14 @@
 ---
-layout: post
 title: "Linux IPC with Pipes"
-category: programming
+date: 2012-07-27
+slug: linux-ipc-with-pipes
+categories: [programming]
 tags: [ipc, pipe]
 ---
 
 Inter-Process Communication (IPC) is a set of methods for exchanging data among multiple processes. IPC is a very common mechanism in Linux and Pipe maybe one of the most widely used IPC methods. When you type `cat foo | grep bar`, you create a pipe to connect *stdout* of `cat` to *stdin* of `grep`. A pipe, as its name states, can be understood as a channel with two ends. Pipe is actually implemented using a piece of kernel memory. The system call `pipe` always create a pipe and two associated file descriptions, `fd[0]` for reading from the pipe and `fd[1]` for writing to the pipe.
 
-<!-- more start -->
+<!--more-->
 
 ![](/image/pipe1.png)
 
@@ -21,7 +22,7 @@ After `pipe` and `fork`, both parent process and child process can read and writ
 
 After that, we use `dup2` to connect *stdin* of the child to pipe1 and *stdout* of the child to pipe2. The pipes are transparent for the child process, it has no idea that it's reading from a pipe and writing to another pipe. Then the parent process can use the two pipes to communicate with the child. In the example program, the child process executes `rev`, which reverse each line it reads from *stdin* and print the result to *stdout*. The parent process passed everything it reads from *stdin* to the child and redirects everything the child prints to *stdout*.
 
-{% highlight c %}
+```c
 #include <stdio.h>
 #include <unistd.h>
 #include <sys/wait.h>
@@ -85,8 +86,6 @@ int main()
 
     return 0;
 }
-{% endhighlight %}
+```
 
 The suitable situation to use pipe is IPC among related processes (related by `fork`) and the communication should be simple enough to use raw binary bytes. The perfect and classic application of pipe is executing binary programs, which is the scenario behind almost every command line typed in a shell. The limitation of pipe is also straightforward: only applies to realted processes and only one-to-one communications. For more advanced IPC, consider FIFO, MessageQueue, Shared Memory and Socket.
-
-<!-- more end -->

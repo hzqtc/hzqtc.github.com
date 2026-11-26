@@ -1,13 +1,14 @@
 ---
-layout: post
 title: "Mac Start Guide for Linuxers"
-category: workspace
+date: 2012-10-29
+slug: mac-start-guide-for-linuxers
+categories: [workspace]
 tags: [mac, linux]
 ---
 
 I just got a late 2009 Macbook Air and I have been using it for a month. As an advanced Linux user, I found Mac OS X is very easy to use with the powerful unix command line tools. As a GUI user, I think Mac provide a consistent and decent user interface. I recommand all Linux users who is exhausted with the Linux desktops to give it a try. Here I want to give the Linuxers a start guide to Mac OS X.
 
-<!-- more start -->
+<!--more-->
 
 ## Command Line Tools
 
@@ -62,5 +63,3 @@ Quite a lot of applications are the same or just a variant, thanks for these gre
 Mac OS X provide a very easy-to-use GUI. The shortcuts for all applications are consistent, for example, `⌘-W` closes current window and `⌘-Q` quits current application. The global menubar is also the statusbar. Mac also provide multiple workspaces, switching between them using trackpad is cool. Full-screen applications will automatically takes an individual workspace. And the scrolling in Mac is smoothed with trackpad. Trackpad is amazing.
 
 The widgets are beautiful and consistent, too. As far as I can see, the same application looks far more beautiful in Mac than in Linux.
-
-<!-- more end -->

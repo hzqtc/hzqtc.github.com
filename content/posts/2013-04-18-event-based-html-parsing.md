@@ -1,7 +1,8 @@
 ---
-layout: post
 title: "Event Based HTML Parsing with Python"
-category: programming
+date: 2013-04-18
+slug: event-based-html-parsing
+categories: [programming]
 tags: [html, parsing, python]
 ---
 
@@ -18,7 +19,7 @@ we only need a small part of it.  The second problem of tree-model based parsing
 is the cost of CPU time. If a big HTML file is parsed and the in-memory model is
 huge, a lot of CPU time is cost to build the model and travel in the model.
 
-<!-- more start -->
+<!--more-->
 
 Event based parsing is simple but efficient. The parser defines certain events
 and the users implement event handles to retrieve information during parsing.
@@ -55,7 +56,7 @@ define two state variable: `withinPostLi` to identify whether the parsing is now
 inside a `<li>` that we are interested in; `fetchData` to identify whether the
 tag text is a support vote or an unsupport vote.
 
-{% highlight python %}
+```python
 
 class JDOOXXParser(HTMLParser.HTMLParser):
 
@@ -93,17 +94,15 @@ class JDOOXXParser(HTMLParser.HTMLParser):
             self.currentImage.xx = int(data)
             self.fetchData = None
 
-{% endhighlight %}
+```
 
 The parser takes the HTML as input and output the photos' informations. Full
 parser example can be found at this
 [gist](https://gist.github.com/hzqtc/5409775). An example run is:
 
-{% highlight bash %}
+```bash
 $ curl -s http://jandan.net/ooxx/page-100 | ./jdooxx.py -o 50 -x 10
 oo =  51, xx =   4, http://ww1.sinaimg.cn/mw600/5c9384d0jw1dn1e8ruuf7j.jpg
 oo =  79, xx =   6, http://ww2.sinaimg.cn/mw600/789830acjw1dn1jt1cni0j.jpg
 oo =  56, xx =   5, http://27.media.tumblr.com/tumblr_ltz6opLwd01qzs0yso1_500.jpg
-{% endhighlight %}
-
-<!-- more end -->
+```

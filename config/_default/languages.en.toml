@@ -1,0 +1,20 @@
+locale = "en-us"
+label = "English"
+direction = "ltr"
+weight = 1
+
+title = "Johnny Huang"
+
+[params]
+  dateFormat = "2 January 2006"
+  mainSections = ["posts"]
+  description = "Whatever scares you or excites you, go do it!"
+
+[params.author]
+  name = "Johnny Huang"
+  image = "img/avatar.png"
+  headline = "Whatever scares you or excites you, go do it!"
+  links = [
+    { github = "https://github.com/hzqtc" },
+    { rss = "/index.xml" },
+  ]

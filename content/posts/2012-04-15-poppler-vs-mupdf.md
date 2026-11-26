@@ -1,13 +1,14 @@
 ---
-layout: post
-title: Poppler vs MuPDF
-category: programming
+title: "Poppler vs MuPDF"
+date: 2012-04-15
+slug: poppler-vs-mupdf
+categories: [programming]
 tags: [pdf, poppler, mupdf]
 ---
 
 I'm looking for a lightweight and fast PDF viewer recently. I tried some [Poppler](http://poppler.freedesktop.org/) based PDF viewers, but they are all very slow when opening large PDF documents. Then I found [MuPDF](http://mupdf.com/). MuPDF is a lightweight PDF library and viewer. It amazed me that it's extremly fast. I becomes interseted in finding out how faster MuPDF actually is than Poppler.
 
-<!-- more start -->
+<!--more-->
 
 ## Experiment Setup
 
@@ -26,5 +27,3 @@ The result shows that MuPDF is 95% faster than Poppler at most and 78% faster at
 ## Conclusion
 
 Poppler uses Cairo to save result to image files. I don't know which is the bottleneck: Poppler iteself or Cairo. Also notice that MuPDF has its own graphics library Fitz. On the other hand, MuPDF is not able to render to other formats other than image. Poppler, with cairo as backend, supports more output formats. Therefore, if you just just want a lightweight and fast PDF viewer, I think you should consider MuPDF. If you want more features, it's better to choose Poppler.
-
-<!-- more end -->

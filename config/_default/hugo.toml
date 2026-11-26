@@ -1,0 +1,21 @@
+baseURL = "https://hzqtc.github.io/"
+theme = "congo"
+defaultContentLanguage = "en"
+
+enableRobotsTXT = true
+summaryLength = 0
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[uglyURLs]
+  posts = true
+
+[permalinks]
+  posts = "/:year/:month/:slug"
+
+[services.googleAnalytics]
+  id = "G-YGDBGRCW3X"

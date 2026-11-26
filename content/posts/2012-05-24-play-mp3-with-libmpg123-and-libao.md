@@ -1,13 +1,14 @@
 ---
-layout: post
-title: Play MP3 with libmpg123 and libao
-category: programming
+title: "Play MP3 with libmpg123 and libao"
+date: 2012-05-24
+slug: play-mp3-with-libmpg123-and-libao
+categories: [programming]
 tags: [mp3, audio, libmpg123, libao]
 ---
 
 I'm rewriting some of my python applications using C. One of them plays online mp3 audio. I used gstreamer to play mp3 and I'm considering switching to a more lightweight solution. Finally, I choose [libmpg123](http://www.mpg123.de/) and [libao](http://xiph.org/ao/). Libmpg123 is used to decode mp3 and libao is then used to make the sound.
 
-<!-- more start -->
+<!--more-->
 
 ![](/image/mp3.png)
 
@@ -15,7 +16,7 @@ I'm rewriting some of my python applications using C. One of them plays online m
 
 Well, the coding part is rather easy. Initialize, allocate some resources, decode some bytes, play the decoded bytes, keep decoding until all done, clean up and shut down. The following sample code shows how to play a mp3 file give in commnd line arguments with libmpg123 and libao.
 
-{% highlight c %}
+```c
 #include <ao/ao.h>
 #include <mpg123.h>
 
@@ -73,25 +74,25 @@ int main(int argc, char *argv[])
 
     return 0;
 }
-{% endhighlight %}
+```
 
 Save the code as *play.c* and build it. Remember you must first install `libmpg123` and `libao`.
 
-{% highlight bash %}
+```bash
 gcc -O2 -o play play.c -lmpg123 -lao
-{% endhighlight %}
+```
 
 Run the programm with a mp3 file path in command line.
 
-{% highlight bash %}
+```bash
 ./play /path/to/file.mp3
-{% endhighlight %}
+```
 
 ## Play URLs
 
 It's a little complicated to play HTTP URLs because you can't pass a URL directly to `mpg123_open`. We should use `mpg123_open_feed` instead. We also use `libcurl` to read HTTP URLs and feed the received data for decoding using `mpg123_feed`. Then we use `mpg123_decode_frame` to try to decode a audio frame. Based on the return value of `mpg123_decode_frame`, we are able to decide the following situations: a frame is successfuly decoded, a new decoding format is encountered or more data is required.
 
-{% highlight c %}
+```c
 #include <curl/curl.h>
 #include <mpg123.h>
 #include <ao/ao.h>
@@ -163,20 +164,18 @@ int main(int argc, char *argv[])
 
     return 0;
 }
-{% endhighlight %}
+```
 
 Save the code as *playurl.c* and build it. Remember you must first install `libmpg123` `libao` and `libcurl`.
 
-{% highlight bash %}
+```bash
 gcc -O2 -o playurl playurl.c -lmpg123 -lao -lcurl
-{% endhighlight %}
+```
 
 Run the programm with a mp3 url in command line.
 
-{% highlight bash %}
+```bash
 ./playurl http://url.to/file.mp3
-{% endhighlight %}
+```
 
 We use `libcurl` to open URL and `play_stream` is called to process the downloaded buffer. The major difference between local file version and URL version is we use different decoding interface. **Notice the `do...while` loop in `play_stream`, it can't be omitted because a piece of downloaded buffer may contains several frames to be decoded.**
-
-<!-- more end -->

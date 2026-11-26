@@ -1,7 +1,8 @@
 ---
-layout: post
 title: "Android Custom Layout: FlowLayout"
-category: programming
+date: 2013-12-13
+slug: android-custom-layout-flowlayout
+categories: [programming]
 tags: [android, java, ui]
 ---
 
@@ -12,7 +13,7 @@ views to a `FlowLayout` and each view is put to the right of the previous one an
 when the current row is full. I'm gonna show you how you could implement your own `FlowLayout` with
 less than 100 lines of code.
 
-<!-- more start -->
+<!--more-->
 
 ## Prerequisites
 
@@ -36,7 +37,7 @@ In `onMeasure()`, we go through all children, measure each child and put the chi
 previous child if there's enough room for it. Otherwise, wrap the line and put the child to next
 line. At last, we know how much room the layout itself want to be to hold all its children.
 
-{%highlight java%}
+```java
 @Override
 protected void onMeasure(int widthMeasureSpec, int heightMeasureSpec) {
   int childLeft = getPaddingLeft();
@@ -71,12 +72,12 @@ protected void onMeasure(int widthMeasureSpec, int heightMeasureSpec) {
   wantedHeight += childTop + lineHeight + getPaddingBottom();
   setMeasuredDimension(myWidth, resolveSize(wantedHeight, heightMeasureSpec));
 }
-{%endhighlight%}
+```
 
 `onLayout()` basicly does the same thing except it layouts the children instead of calculating the
 dimension.
 
-{%highlight java%}
+```java
 @Override
 protected void onLayout(boolean changed, int left, int top, int right, int bottom) {
   int childLeft = getPaddingLeft();
@@ -100,11 +101,11 @@ protected void onLayout(boolean changed, int left, int top, int right, int botto
     childLeft += childWidth + paddingHorizontal;
   }
 }
-{%endhighlight%}
+```
 
 To make use of our fresh new `FlowLayout`, put it in an activity and add some views into it.
 
-{%highlight java%}
+```java
 public class MainActivity extends Activity {
   @Override
   protected void onCreate(Bundle savedInstanceState) {
@@ -126,7 +127,7 @@ public class MainActivity extends Activity {
     return textView;
   }
 }
-{%endhighlight%}
+```
 
 We add the country name of all locale available on this device into a FlowLayout and see how it
 works:
@@ -136,5 +137,3 @@ works:
 ![](/image/flowlayout_landscape.png)
 
 The full code lives on [gist](https://gist.github.com/hzqtc/7940858).
-
-<!-- more end -->

@@ -1,7 +1,8 @@
 ---
-layout: post
 title: "Image Duplication Detection"
-category: programming
+date: 2013-04-19
+slug: image-duplication-detection
+categories: [programming]
 tags: [image, python]
 ---
 
@@ -16,7 +17,7 @@ normal files, because two same image may be in different formats, of different
 dimensions, have different sizes. Hash values can't be relied to detect image
 duplications, other image features should be taken into consideration.
 
-<!-- more start -->
+<!--more-->
 
 First of all, I will introduce you a simple but effective method for detecting
 image duplicates: [Perceptual Hash
@@ -28,7 +29,7 @@ probably duplicate to each other.
 I wrote a Python script to compare two image using this method (read the
 reference above if you want to understand it).
 
-{% highlight python %}
+```python
 #!/usr/bin/python
 
 import sys
@@ -60,7 +61,7 @@ if __name__ == '__main__':
         hash2 = avhash(img2)
         dist = hamming(hash1, hash2)
         print "hash(%s) = %d\nhash(%s) = %d\nhamming distance = %d\nsimilarity = %d%%" % (img1, hash1, img2, hash2, dist, (64 - dist) * 100 / 64)
-{% endhighlight %}
+```
 
 And I grab some pictures on the internet.
 
@@ -70,7 +71,7 @@ They all have different formats, sizes and their pixels are slightly different
 from each other, except `2.png` is an identical copy of `2.jpg`. The comparing
 results:
 
-{% highlight bash %}
+```bash
 $ ./imgcmp.py 1.jpg 2.jpg
 hash(1.jpg) = 14933407633201104831
 hash(2.jpg) = 14919930918911018815
@@ -94,7 +95,7 @@ hash(2.jpg) = 14919930918911018815
 hash(2.png) = 14919930918911018815
 hamming distance = 0
 similarity = 100%
-{% endhighlight %}
+```
 
 Well, the results explain themselves.
 
@@ -108,5 +109,3 @@ let me know).
 
 Congratulations if you read here! You definitely have a potentiality to become
 as ballache as me!
-
-<!-- more end -->

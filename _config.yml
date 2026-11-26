@@ -1,8 +1,0 @@
-safe: true
-url: https://hzqtc.github.io/
-
-highlighter: pygments
-permalink: /:year/:month/:title.html
-paginate: 5
-
-exclude: [README.md]
