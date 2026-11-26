@@ -53,19 +53,15 @@ enableImageWebp = true
 [taxonomy]
   showTermCount = true
 
-# To complete Giscus setup:
-# 1. Enable GitHub Discussions in your repository settings.
-# 2. Install the Giscus GitHub App on this repository.
-# 3. Visit https://giscus.app/ to obtain repoID and categoryID and fill them in below.
 [giscus]
   repo = "hzqtc/hzqtc.github.com"
-  repoID = ""
+  repoID = "MDEwOlJlcG9zaXRvcnkzNTAxODcz"
   category = "Announcements"
-  categoryID = ""
+  categoryID = "DIC_kwDOADVvMc4DMDfP"
   mapping = "pathname"
   strict = "0"
   reactionsEnabled = "1"
   emitMetadata = "0"
-  inputPosition = "top"
+  inputPosition = "bottom"
   lang = "en"
   loading = "lazy"
