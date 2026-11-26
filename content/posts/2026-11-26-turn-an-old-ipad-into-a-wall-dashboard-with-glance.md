@@ -30,7 +30,7 @@ Glance automatically rotates through six full-screen slides (you can also swipe 
 
 ### 1. Weather & World Clocks
 
-![Weather dashboard](https://github.com/hzqtc/glance/blob/main/docs/screenshots/weather.jpg?raw=true)
+![Weather dashboard](https://raw.githubusercontent.com/hzqtc/glance/main/docs/screenshots/weather.jpg)
 
 A room-readable clock paired with current conditions, a scrollable 24-hour forecast, a 5-day outlook, air quality (US AQI), UV index, and sunrise/sunset. Along the bottom are live clocks and weather for your favorite cities around the world — tap any city card and the whole screen (including the sky) shifts to that city.
 
@@ -40,7 +40,7 @@ Weather data is mostly fetched from Open Meteo which is free without need for an
 
 ### 2. Stocks Watchlist
 
-![Stocks dashboard](https://github.com/hzqtc/glance/blob/main/docs/screenshots/stocks.jpg?raw=true)
+![Stocks dashboard](https://raw.githubusercontent.com/hzqtc/glance/main/docs/screenshots/stocks.jpg)
 
 A clean 20-card watchlist (indices, stocks, crypto, gold, oil — whatever symbols you put in the config) with a tappable hero chart spanning `1D` all the way to `ALL`. You can drag across the chart to inspect past prices, switch cards between `$`, `%`, and market cap, and it automatically polls faster when the market is open and slows down after hours.
 
@@ -48,13 +48,13 @@ Financial data is fetched from Yahoo Finance for personal use only.
 
 ### 3. Family Calendar
 
-![Calendar dashboard](https://github.com/hzqtc/glance/blob/main/docs/screenshots/calendar.jpg?raw=true)
+![Calendar dashboard](https://raw.githubusercontent.com/hzqtc/glance/main/docs/screenshots/calendar.jpg)
 
 A side-by-side month grid and daily agenda that pulls from your private `.ics` calendar links (Apple iCloud, Google Calendar, Outlook — anything with a secret `.ics` or `webcal://` URL). It also includes US federal holidays, Chinese lunar dates (1900–2100), a "NOW" indicator on active events, and a countdown pill for your next upcoming trip.
 
 ### 4. Live World Map & Exchange Rates
 
-![World dashboard](https://github.com/hzqtc/glance/blob/main/docs/screenshots/world.jpg?raw=true)
+![World dashboard](https://raw.githubusercontent.com/hzqtc/glance/main/docs/screenshots/world.jpg)
 
 A real-time day/night world map centered on your home city, showing flight arcs to your other cities, live FX rates derived automatically from those cities, plus toggleable live layers:
 
@@ -67,13 +67,13 @@ Data is all computed or fetched from public domains.
 
 ### 5. Headlines (RSS + QR Code)
 
-![Headlines dashboard](https://github.com/hzqtc/glance/blob/main/docs/screenshots/news.jpg?raw=true)
+![Headlines dashboard](https://raw.githubusercontent.com/hzqtc/glance/main/docs/screenshots/news.jpg)
 
 Point Glance at up to four RSS or Atom feeds and it renders them in clean columns. Since nobody wants to read long articles on a wall-mounted tablet, tapping any headline pops up a summary and a **QR code** you can scan with your phone. If you add a free Gemini API key, it can also generate a 2–3 sentence AI TL;DR right inside the popover.
 
 ### 6. Photo Frame
 
-![Photos frame](https://github.com/hzqtc/glance/blob/main/docs/screenshots/photos.jpg?raw=true)
+![Photos frame](https://raw.githubusercontent.com/hzqtc/glance/main/docs/screenshots/photos.jpg)
 
 Link one or more shared Google Photos albums and Glance turns your iPad into a smart digital photo frame. It automatically groups landscape and portrait shots into full-bleed collages (so vertical photos don't get awkward black bars), overlays the date and location, and interleaves photos between your other dashboards.
 
@@ -82,7 +82,7 @@ never post those URLs, add them to your .gitignore or set as secret on Vercel. D
 
 ### Night Ambient Mode
 
-![Night ambient mode](https://github.com/hzqtc/glance/blob/main/docs/screenshots/ambient.jpg?raw=true)
+![Night ambient mode](https://raw.githubusercontent.com/hzqtc/glance/main/docs/screenshots/ambient.jpg)
 
 At night (11 PM – 7 AM by default), Glance dims down into a quiet bedside clock: a minimal analog dial with a ticking second hand, the date, current weather, and a countdown to sunrise. Background animations and polling pause behind it, and the layout gently shifts a few pixels every minute to avoid static image retention. Tap anywhere to wake the full dashboards back up.
 
