@@ -1,10 +1,19 @@
 ---
-title: "Turning an Old iPad into a Wall/Desktop Dashboard or Google Photo Frame"
+title: "Turning an Old iPad into a Always-On Weather Dashboard or Photo Frame"
 date: 2026-11-26
 slug: turn-an-old-ipad-into-a-wall-dashboard-with-glance
 categories: [projects]
 tags: [ipad, dashboard, pwa, go, vercel, self-hosted]
 ---
+
+{{< alert "apple" >}}
+**Prefer a ready-built native iPad app instead of self-hosting?**
+If you'd rather skip the Vercel setup, GitHub forks, and config files, I also built a native iPadOS version — [**Solari: Always-On Display**](https://apps.apple.com/us/app/id6839708217) (iPadOS 15+) — that works out of the box:
+
+- **Zero hosting or API keys:** Includes native Apple WeatherKit, air quality, photo frame, calendar, live World Map, Headlines with built-in AI TL;DR, and iCloud settings sync.
+
+_(Running an older iPad stuck on iOS 12–14? Keep reading — the open-source web version below is built specifically for it.)_
+{{< /alert >}}
 
 If you have an old iPad sitting in a drawer, you probably know the frustration: the screen still looks great, the battery still holds a charge when
 plugged in, and yet the App Store won't let you install almost anything modern because it's stuck on an old iOS version.
@@ -59,7 +68,7 @@ faster when the market is open and slows down after hours.
 
 Financial data is fetched from Yahoo Finance for personal use only.
 
-### 3. Family Calendar
+### 3. Calendar
 
 ![Calendar dashboard](https://raw.githubusercontent.com/hzqtc/glance/main/docs/screenshots/calendar.jpg)
 
