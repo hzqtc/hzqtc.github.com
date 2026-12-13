@@ -235,3 +235,50 @@
     border-left-color: rgb(var(--color-neutral-600));
   }
 }
+
+/* Keep top-nav icons on a single horizontal row on small screens */
+.nav-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-icons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-icons li {
+  display: flex;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .nav-menu {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.75rem;
+  }
+
+  .nav-links,
+  .nav-icons {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.75rem;
+  }
+}
