@@ -1,0 +1,51 @@
+{{- $categories := .Site.Taxonomies.categories.ByCount -}}
+{{- $tags := .Site.Taxonomies.tags.ByCount -}}
+{{- $current := .RelPermalink -}}
+{{- if or $categories $tags }}
+  <aside class="home-sidebar" aria-label="Categories and Tags">
+    <div class="home-sidebar-inner">
+      {{- with $categories }}
+        <section class="home-sidebar-section">
+          <h2 class="home-sidebar-heading">
+            <a href="{{ "categories/" | relURL }}">Categories</a>
+          </h2>
+          <ul class="home-category-list">
+            {{- range . }}
+              {{- $isActive := eq .Page.RelPermalink $current -}}
+              <li>
+                <a
+                  href="{{ .Page.RelPermalink }}"
+                  class="home-category-link{{ if $isActive }} is-active{{ end }}"
+                  {{ if $isActive }}aria-current="page"{{ end }}
+                >
+                  <span>{{ .Page.Title }}</span>
+                  <span class="home-taxonomy-count">{{ .Count }}</span>
+                </a>
+              </li>
+            {{- end }}
+          </ul>
+        </section>
+      {{- end }}
+      {{- with $tags }}
+        <section class="home-sidebar-section">
+          <h2 class="home-sidebar-heading">
+            <a href="{{ "tags/" | relURL }}">Tags</a>
+          </h2>
+          <div class="home-tag-cloud">
+            {{- range . }}
+              {{- $isActive := eq .Page.RelPermalink $current -}}
+              <a
+                href="{{ .Page.RelPermalink }}"
+                class="home-tag-pill{{ if $isActive }} is-active{{ end }}"
+                {{ if $isActive }}aria-current="page"{{ end }}
+              >
+                <span>{{ .Page.Title }}</span>
+                <span class="home-taxonomy-count">{{ .Count }}</span>
+              </a>
+            {{- end }}
+          </div>
+        </section>
+      {{- end }}
+    </div>
+  </aside>
+{{- end }}

@@ -14,6 +14,26 @@
   weight = 30
 
 [[main]]
+  identifier = "github"
+  title = "GitHub"
+  url = "https://github.com/hzqtc"
+  weight = 90
+  [main.params]
+    icon = "github"
+    showName = false
+    target = "_blank"
+    rel = "noopener noreferrer"
+
+[[main]]
+  identifier = "rss"
+  title = "RSS"
+  url = "/index.xml"
+  weight = 95
+  [main.params]
+    icon = "rss"
+    showName = false
+
+[[main]]
   identifier = "search"
   weight = 99
   [main.params]
