@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Wayprint</title>
+  <meta name="description" content="Wayprint Privacy Policy: 100% on-device photo location mapping, bundled offline place lookup, zero accounts, zero cloud uploads, and zero third-party analytics or tracking.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/app-icon.png" alt="Wayprint app icon" width="34" height="34">
+        <span>Wayprint</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a class="nav-hide-mobile" href="index.html#features">Features</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container-narrow">
+        <h1>Privacy Policy</h1>
+        <p>Last updated: December 22, 2026</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 12px;">
+      <div class="container-narrow">
+        <article class="doc-card">
+          <div class="summary-callout">
+            <strong>The short version</strong>
+            <p>Wayprint does not collect, transmit, store on our servers, or sell any of your personal data, photos, or travel history. Everything runs on your device.</p>
+          </div>
+
+          <h2>1. Photo Library Access &amp; On-Device Processing</h2>
+          <p>Wayprint requests read-only access to your Apple Photos library solely to read capture dates, GPS metadata, favorite flags, and local thumbnails so it can build your travel timeline, statistics, and 3D globe map.</p>
+          <ul>
+            <li>All photo scanning, trip clustering, and statistics calculations run locally on your iPhone or iPad using Apple&rsquo;s PhotoKit framework.</li>
+            <li>Wayprint never modifies or deletes your photos, and never uploads your photos, thumbnails, or travel coordinates to our servers or any third-party service.</li>
+            <li>Wayprint works with both <strong>Full Access</strong> and <strong>Limited Access</strong> (selected photos only), and includes a built-in <strong>Sample Globe</strong> mode that requires no photo permission at all.</li>
+            <li>Wayprint does not request background location tracking or continuously access your device&rsquo;s live GPS.</li>
+          </ul>
+
+          <h2>2. Offline Place Names &amp; Apple Map Services</h2>
+          <p>To label your stops with localized city and country names while protecting your privacy:</p>
+          <ul>
+            <li><strong>Bundled Offline GeoNames Index:</strong> Wayprint includes an offline multilingual <a href="https://www.geonames.org">GeoNames</a> spatial index (CC BY 4.0) inside the app bundle so city and country names resolve instantaneously on-device with zero network requests.</li>
+            <li><strong>Optional On-Tap Refinement:</strong> When you open a specific stop&rsquo;s details, Wayprint may optionally ask Apple&rsquo;s built-in <code>CLGeocoder</code> to refine the city/region name in your chosen language using coordinates rounded to approximately 2&nbsp;km. Map tiles are provided by Apple MapKit. Both Apple services are subject to Apple&rsquo;s Privacy Policy.</li>
+          </ul>
+
+          <h2>3. Data Stored Locally on Your Device</h2>
+          <p>To remember your preferences and avoid repeated lookups, Wayprint stores only local operational data on your device:</p>
+          <ul>
+            <li><strong>App Preferences:</strong> Settings such as appearance (Auto/Light/Dark), distance unit (km/mi), app language, and selected Home Base are stored locally in iOS <code>UserDefaults</code>.</li>
+            <li><strong>Place Name Cache:</strong> A local JSON cache of refined city/country labels stored in the app&rsquo;s <code>Application Support</code> directory on your device. Deleting the app removes all locally stored data.</li>
+          </ul>
+
+          <h2>4. Zero Analytics, Tracking, or Third-Party SDKs</h2>
+          <p>Wayprint contains no advertising networks, no third-party analytics or crash-reporting SDKs, no user accounts, and no cross-app tracking. We do not collect device identifiers, usage telemetry, or location history.</p>
+
+          <h2>5. Support Communications</h2>
+          <p>If you choose to contact us by email at <a href="mailto:glanceiossupport@gmail.com">glanceiossupport@gmail.com</a>, we will only use your email address and message content to respond to your support request and will not share it with third parties.</p>
+
+          <h2>6. Children&rsquo;s Privacy</h2>
+          <p>Because Wayprint operates on-device and collects no personal data, it does not knowingly collect personal information from children or anyone else.</p>
+
+          <h2>7. Changes to This Policy</h2>
+          <p>If we update this Privacy Policy in the future, we will post the revised version on this page and update the &ldquo;Last updated&rdquo; date above.</p>
+
+          <h2>8. Contact</h2>
+          <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:glanceiossupport@gmail.com?subject=Wayprint%20Privacy">glanceiossupport@gmail.com</a>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Wayprint. Place data &copy; <a href="https://www.geonames.org">GeoNames</a> (CC BY 4.0).</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
+        <a href="mailto:glanceiossupport@gmail.com?subject=Wayprint%20Support">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
