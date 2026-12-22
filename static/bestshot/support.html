@@ -3,50 +3,104 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow, noarchive">
-  <title>ShotPick — Support</title>
-  <style>
-    :root { color-scheme: light dark; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 720px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.65;
-    }
-    h1, h2, h3 { line-height: 1.25; }
-    .meta { opacity: 0.65; font-size: 0.9rem; margin-bottom: 24px; }
-    a { color: #5046E5; }
-    @media (prefers-color-scheme: dark) {
-      a { color: #7B75FF; }
-    }
-  </style>
+  <title>Support &amp; FAQ — ShotPick</title>
+  <meta name="description" content="Get help with ShotPick: answers on offline scanning, safe deletion, best-shot ranking, iCloud Photos, one-time Pro unlock, and restoring purchases.">
+  <meta name="apple-itunes-app" content="app-id=6847978363">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>ShotPick Support</h1>
-  <p class="meta">Need help? Email <a href="mailto:glanceiossupport@gmail.com">glanceiossupport@gmail.com</a>.</p>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/app-icon.png" alt="ShotPick app icon" width="34" height="34">
+        <span>ShotPick</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a class="nav-hide-mobile" href="index.html#features">Features</a>
+        <a class="nav-hide-mobile" href="index.html#pricing">Pricing</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
 
-  <h2>Frequently Asked Questions</h2>
+  <main>
+    <section class="page-hero">
+      <div class="container-narrow">
+        <h1>Support &amp; FAQ</h1>
+        <p>Everything you need to know about using ShotPick on iPhone and iPad.</p>
+      </div>
+    </section>
 
-  <h3>Does ShotPick upload my photos to the cloud?</h3>
-  <p>No. All analysis runs 100% locally on your device. ShotPick works even in Airplane Mode.</p>
+    <section class="section" style="padding-top: 12px;">
+      <div class="container-narrow">
+        <div class="support-contact-box">
+          <div>
+            <h2>Need help or have feedback?</h2>
+            <p>Send us an email and we&rsquo;ll get back to you as soon as possible.</p>
+          </div>
+          <a class="btn-light" href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Support">Email Support</a>
+        </div>
 
-  <h3>Can I recover photos I deleted?</h3>
-  <p>Yes. ShotPick only moves photos to Apple Photos' built-in <strong>Recently Deleted</strong> album, where they remain recoverable for 30 days.</p>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How is ShotPick different from Apple Photos&rsquo; built-in Duplicates album?</summary>
+            <p>Apple Photos&rsquo; built-in Duplicates view only detects exact or near-identical copies of the same image file. ShotPick goes further by grouping similar bursts, retakes, and slightly different poses taken during the same moment &mdash; then ranks them by sharpness, composition, exposure, open eyes, and smiles so you can keep the best frame in seconds.</p>
+          </details>
 
-  <h3>How does the free plan work?</h3>
-  <p>Browsing, comparing, and marking moments reviewed are always free. You can clean up to 5 photo moments for free. ShotPick Pro is a single one-time purchase (no subscription) that unlocks unlimited cleanups forever, with Family Sharing.</p>
+          <details class="faq-item">
+            <summary>Where do deleted photos go? Can I undo a deletion?</summary>
+            <p>ShotPick never permanently erases photos immediately. Any photo you delete is moved to Apple Photos&rsquo; standard <strong>Recently Deleted</strong> album, where it stays recoverable for 30 days. Apple Photos also asks for your confirmation before moving photos to Recently Deleted.</p>
+          </details>
 
-  <h3>How do I restore my purchase on a new device?</h3>
-  <p>Open <strong>Settings</strong> in ShotPick and tap <strong>Restore Purchases</strong> while signed in with the same Apple Account.</p>
+          <details class="faq-item">
+            <summary>Does ShotPick really work 100% offline?</summary>
+            <p>Yes. All similarity clustering, sharpness analysis, and face/blink/smile scoring run locally on your iPhone or iPad using Apple&rsquo;s Vision framework &mdash; even in Airplane Mode. ShotPick has no cloud backend, no accounts, and no tracking SDKs. The only times your device uses the network are when unlocking/restoring ShotPick Pro through Apple&rsquo;s App Store, or if you explicitly tap <strong>iCloud HD</strong> to fetch an iCloud-only photo from your own iCloud Photos library.</p>
+          </details>
 
-  <h3>Why are some photos missing?</h3>
-  <p>If you granted Limited Photo Access, open <strong>Settings</strong> in ShotPick and tap <strong>Manage Selected Photos</strong>, or grant Full Access in iOS Settings &gt; ShotPick &gt; Photos.</p>
+          <details class="faq-item">
+            <summary>How can I customize which photos are automatically selected to keep?</summary>
+            <p>Open <strong>Settings</strong> (gear icon in the top right) to tune <strong>Photo Grouping</strong> similarity, <strong>Blink Detection</strong> sensitivity (Relaxed, Balanced, or Strict), and <strong>Default Keep Rules</strong> &mdash; including All Eyes Open, Minimum Smile, Minimum Sharpness, Minimum Aesthetic, Max Photos to Keep, Always Keep Favorites, and Always Keep Edited Photos.</p>
+          </details>
 
-  <h2>Legal</h2>
-  <p>
-    <a href="privacy.html">Privacy Policy</a> ·
-    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a>
-  </p>
+          <details class="faq-item">
+            <summary>Can I adjust which photos belong in a group?</summary>
+            <p>Yes. Inside any moment, tap the <strong>&hellip;</strong> menu to add photos from your library or mark a moment as Reviewed/Pending. Use the <strong>Move</strong> action in the bottom bar (or full-screen photo viewer) to move selected shots to another nearby moment or exclude them from all groups without deleting them.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How does pricing work? Is there a subscription?</summary>
+            <p>There is no subscription. Scanning, browsing, and comparing photos are always unlimited and free, and you get <strong>5 free moment cleanups</strong> to try the full experience. <strong>ShotPick Pro</strong> is a single one-time purchase ($5.99 USD, regional pricing varies) that unlocks unlimited cleanups forever on both iPhone and iPad, with <strong>Apple Family Sharing</strong> included.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I restore ShotPick Pro on a new device or redeem an offer code?</summary>
+            <p>To restore a previous purchase, open <strong>Settings &rarr; Restore Purchases</strong> while signed in with the same Apple Account (or a Family Sharing member account). If you have an App Store offer code, redeem it via its direct Apple redemption link or in the <strong>App Store app &rarr; Profile &rarr; Redeem Gift Card or Code</strong>, then open ShotPick (tap <strong>Restore Purchases</strong> if Pro doesn&rsquo;t appear immediately).</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What devices and iOS versions are supported?</summary>
+            <p>ShotPick requires <strong>iOS 18.0 or later</strong> on iPhone, or <strong>iPadOS 18.0 or later</strong> on iPad.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 ShotPick. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
+        <a href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Support">Contact</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

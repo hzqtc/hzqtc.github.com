@@ -3,45 +3,95 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow, noarchive">
-  <title>ShotPick — Privacy Policy</title>
-  <style>
-    :root { color-scheme: light dark; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      max-width: 720px;
-      margin: 40px auto;
-      padding: 0 20px;
-      line-height: 1.65;
-    }
-    h1, h2 { line-height: 1.25; }
-    .meta { opacity: 0.65; font-size: 0.9rem; margin-bottom: 24px; }
-    a { color: #5046E5; }
-    @media (prefers-color-scheme: dark) {
-      a { color: #7B75FF; }
-    }
-  </style>
+  <title>Privacy Policy — ShotPick</title>
+  <meta name="description" content="ShotPick Privacy Policy: 100% on-device photo analysis, zero cloud uploads, zero accounts, and zero third-party analytics or tracking.">
+  <meta name="apple-itunes-app" content="app-id=6847978363">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p class="meta">Effective Date: December 14, 2026 · ShotPick for iOS &amp; iPadOS</p>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/app-icon.png" alt="ShotPick app icon" width="34" height="34">
+        <span>ShotPick</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a class="nav-hide-mobile" href="index.html#features">Features</a>
+        <a class="nav-hide-mobile" href="index.html#pricing">Pricing</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
 
-  <h2>1. 100% On-Device Processing</h2>
-  <p>ShotPick analyzes your photos entirely on your iPhone or iPad using Apple's on-device Vision and Core Image frameworks. Your photos, thumbnails, face metrics, and library metadata never leave your device.</p>
+  <main>
+    <section class="page-hero">
+      <div class="container-narrow">
+        <h1>Privacy Policy</h1>
+        <p>Last updated: December 22, 2026</p>
+      </div>
+    </section>
 
-  <h2>2. Zero Data Collection</h2>
-  <p>We do not collect, store, sell, or share any personal information, photos, analytics, crash telemetry, or advertising identifiers. ShotPick does not require an account and works completely offline in Airplane Mode.</p>
+    <section class="section" style="padding-top: 12px;">
+      <div class="container-narrow">
+        <article class="doc-card">
+          <div class="summary-callout">
+            <strong>The short version</strong>
+            <p>ShotPick does not collect, transmit, store on external servers, or sell any of your personal data or photos. All photo analysis runs 100% on your device.</p>
+          </div>
 
-  <h2>3. Local Storage Only</h2>
-  <p>ShotPick stores a local SQLite index of photo similarity scores and your app preferences solely on your device so future scans are fast. This cache is excluded from iCloud Backup and is permanently removed if you delete the app.</p>
+          <h2>1. Photo Library Access &amp; On-Device Processing</h2>
+          <p>ShotPick requests access to your Apple Photos library solely to find similar photos, evaluate visual quality (sharpness, composition, exposure, eye openness, and smiles), and perform actions you explicitly initiate (such as deleting unselected shots, favoriting photos, or adding them to albums).</p>
+          <ul>
+            <li>All image analysis runs locally on your iPhone or iPad using Apple&rsquo;s on-device Vision and PhotoKit frameworks.</li>
+            <li>Your photos, face crops, metadata, and locations are never uploaded to our servers or any third-party service.</li>
+            <li>If your library uses iCloud Photos with Optimize Storage enabled, Apple&rsquo;s PhotoKit may download images from your own iCloud account directly to your device when needed (for example, when you tap <strong>iCloud HD</strong>). We never have access to your iCloud data.</li>
+          </ul>
 
-  <h2>4. Photo Library Access</h2>
-  <p>ShotPick accesses your Apple Photos library only with your permission to find similar shots, mark favorites, add photos to albums you choose, or move photos you confirm to Apple Photos' 30-day Recently Deleted album. Nothing is ever deleted without your explicit confirmation.</p>
+          <h2>2. Data Stored Locally on Your Device</h2>
+          <p>To keep ShotPick fast and remember your preferences across launches, the app stores only local operational data on your device:</p>
+          <ul>
+            <li><strong>Analysis Cache:</strong> A local SQLite database of numerical quality scores and photo identifiers so ShotPick does not need to rescan your library every time you open it. You can clear this cache anytime via <em>Settings &rarr; Rescan All Photos</em> or by deleting the app.</li>
+            <li><strong>App Preferences:</strong> Settings such as theme, language, grouping preset, blink sensitivity, keep rules, and reviewed state stored in iOS <code>UserDefaults</code>.</li>
+            <li><strong>Free Cleanup Counter:</strong> Stored locally in the iOS Keychain (device-only) solely to keep track of the 5 free starter cleanups without requiring an account or server.</li>
+          </ul>
 
-  <h2>5. In-App Purchases</h2>
-  <p>ShotPick Pro is a one-time purchase processed entirely by Apple via StoreKit. We never receive your payment details or Apple Account information.</p>
+          <h2>3. Zero Analytics, Tracking, or Third-Party SDKs</h2>
+          <p>ShotPick contains no advertising networks, no third-party analytics or crash-reporting SDKs, and no cross-app tracking. We do not collect device identifiers, usage telemetry, or location history.</p>
 
-  <h2>6. Contact</h2>
-  <p>Questions about privacy? Email us at <a href="mailto:glanceiossupport@gmail.com">glanceiossupport@gmail.com</a>.</p>
+          <h2>4. In-App Purchases</h2>
+          <p>The optional one-time <strong>ShotPick Pro</strong> unlock is processed exclusively by Apple via StoreKit and the App Store. We do not receive your payment details, billing address, or Apple Account information.</p>
+
+          <h2>5. Support Communications</h2>
+          <p>If you choose to contact us by email at <a href="mailto:glanceiossupport@gmail.com">glanceiossupport@gmail.com</a>, we will only use your email address and message content to respond to your support request and will not share it with third parties.</p>
+
+          <h2>6. Children&rsquo;s Privacy</h2>
+          <p>Because ShotPick operates entirely on-device and collects no personal data, it does not knowingly collect personal information from children or anyone else.</p>
+
+          <h2>7. Changes to This Policy</h2>
+          <p>If we update this Privacy Policy in the future, we will post the revised version on this page and update the &ldquo;Last updated&rdquo; date above.</p>
+
+          <h2>8. Contact</h2>
+          <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Privacy">glanceiossupport@gmail.com</a>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 ShotPick. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
+        <a href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Support">Contact</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
