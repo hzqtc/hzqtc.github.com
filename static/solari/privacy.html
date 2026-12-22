@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Solari</title>
+  <meta name="description" content="Solari Privacy Policy: on-device Photos and Calendar access, zero accounts, zero ad or analytics SDKs, and private iCloud sync.">
+  <meta name="apple-itunes-app" content="app-id=6839708217">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/app-icon.png" alt="Solari app icon" width="34" height="34">
+        <span>Solari</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a class="nav-hide-mobile" href="index.html#features">Features</a>
+        <a class="nav-hide-mobile" href="index.html#pricing">Pricing</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container-narrow">
+        <h1>Privacy Policy</h1>
+        <p>Last updated: December 22, 2026</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 12px;">
+      <div class="container-narrow">
+        <article class="doc-card">
+          <div class="summary-callout">
+            <strong>The short version</strong>
+            <p>Solari is designed to be a private, always-on smart display for your iPad. We do not require an account, we do not sell or share your personal data, and we do not include third-party advertising or analytics SDKs.</p>
+          </div>
+
+          <h2>1. On-Device Data Access</h2>
+          <p>Your personal photos and calendar schedules remain strictly on your device:</p>
+          <ul>
+            <li><strong>Photos:</strong> With your permission, Solari reads photos from the Apple Photos albums you choose strictly to display them on your iPad. Photos never leave your device.</li>
+            <li><strong>Calendars:</strong> With your permission, Solari reads events from Apple Calendar (EventKit) and any custom <code>.ics</code> / <code>webcal://</code> URLs you add. Calendar data is fetched directly by your device and is never sent to our servers.</li>
+            <li><strong>Location (Optional):</strong> If you choose to detect your Home city automatically, Solari uses your approximate location once on-device to resolve your city name and coordinates.</li>
+          </ul>
+
+          <h2>2. Weather, Telemetry, News &amp; AI Summaries</h2>
+          <ul>
+            <li><strong>Weather &amp; Telemetry:</strong> To display weather, air quality, and exchange rates, Solari sends only the latitude, longitude, and currency codes of your configured cities to our API.</li>
+            <li><strong>Device Attestation &amp; Pro Verification:</strong> To protect API reliability and verify Solari Pro access, requests include an anonymous Apple App Attest device token and (for Pro features) a signed StoreKit 2 subscription receipt verified cryptographically without storing any personal identity.</li>
+            <li><strong>News &amp; AI TL;DR:</strong> RSS/Atom news feeds and custom calendar feeds are fetched directly from the publishers you select. If you tap an article to generate an AI TL;DR summary (Solari Pro), only that article&rsquo;s public URL, title, and display language are sent to our API to produce the summary.</li>
+          </ul>
+
+          <h2>3. iCloud Settings Sync (Solari Pro)</h2>
+          <p>If you subscribe to Solari Pro, your app settings (selected cities, slide order, and preferences) are synced across your iPads using your private Apple iCloud (CloudKit) database. This data is stored under your Apple Account and is inaccessible to us.</p>
+
+          <h2>4. Subscriptions</h2>
+          <p>Solari Pro subscriptions are processed entirely by Apple through the App Store and StoreKit. We never receive your payment information, billing address, or Apple Account details. You can manage or cancel your subscription anytime in iPad Settings.</p>
+
+          <h2>5. Support Communications</h2>
+          <p>If you contact us by email at <a href="mailto:glanceiossupport@gmail.com">glanceiossupport@gmail.com</a>, we will only use your email address and message content to respond to your support request and will not share it with third parties.</p>
+
+          <h2>6. Changes to This Policy</h2>
+          <p>If we update this Privacy Policy, we will post the revised version on this page and update the &ldquo;Last updated&rdquo; date above.</p>
+
+          <h2>7. Contact</h2>
+          <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:glanceiossupport@gmail.com?subject=Solari%20Privacy">glanceiossupport@gmail.com</a>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Solari for iPadOS. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
+        <a href="mailto:glanceiossupport@gmail.com?subject=Solari%20for%20iPad%20Support">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
