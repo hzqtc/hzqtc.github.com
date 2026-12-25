@@ -248,25 +248,49 @@ a:hover {
   margin-bottom: 28px;
 }
 
-.btn-primary {
+.btn-appstore {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  padding: 14px 24px;
+  gap: 12px;
+  padding: 13px 24px;
   border-radius: 16px;
   background: var(--ink);
   color: #ffffff;
   font-weight: 600;
-  font-size: 0.96rem;
-  box-shadow: 0 12px 26px rgba(11, 25, 44, 0.2);
+  box-shadow: 0 12px 26px rgba(11, 25, 44, 0.22);
   transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
 }
 
-.btn-primary:hover {
+.btn-appstore:hover {
   background: #132c47;
   transform: translateY(-2px);
-  box-shadow: 0 16px 32px rgba(11, 25, 44, 0.26);
+  box-shadow: 0 16px 32px rgba(11, 25, 44, 0.28);
   text-decoration: none;
+}
+
+.btn-appstore svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.btn-appstore-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.15;
+}
+
+.btn-appstore-small {
+  font-size: 0.7rem;
+  font-weight: 500;
+  opacity: 0.82;
+}
+
+.btn-appstore-large {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
 }
 
 .btn-secondary {
@@ -553,15 +577,13 @@ a:hover {
   font-size: 1.04rem;
 }
 
-.cta-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
+.cta-banner .btn-appstore {
+  background: #ffffff;
+  color: var(--ink);
 }
 
-.cta-banner .btn-light {
-  padding: 13px 22px;
+.cta-banner .btn-appstore:hover {
+  background: #f8fafc;
 }
 
 /* ==================== Subpages (Support & Privacy) ==================== */
