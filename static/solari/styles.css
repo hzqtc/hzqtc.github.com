@@ -401,6 +401,11 @@ a:hover {
   color: #ffffff;
 }
 
+.framed-card--emerald {
+  background: linear-gradient(145deg, #062c22 0%, #065f46 50%, #10b981 100%);
+  color: #ffffff;
+}
+
 .framed-card--ocean {
   background: linear-gradient(155deg, #0b2239 0%, #0f4c81 52%, #0d9488 100%);
   color: #ffffff;
