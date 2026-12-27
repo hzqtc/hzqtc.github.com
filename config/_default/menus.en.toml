@@ -44,3 +44,31 @@
   weight = 100
   [main.params]
     action = "appearance"
+
+[[apps]]
+  identifier = "solari"
+  name = "Solari"
+  title = "Solari — Always-On Smart Display for iPad"
+  url = "/solari/"
+  weight = 10
+
+[[apps]]
+  identifier = "wayprint"
+  name = "Wayprint"
+  title = "Wayprint — Private Travel Atlas & 3D Globe"
+  url = "/wayprint/"
+  weight = 20
+
+[[apps]]
+  identifier = "shotpick"
+  name = "ShotPick"
+  title = "ShotPick — Offline Best Photo Picker & Duplicate Cleaner"
+  url = "/bestshot/"
+  weight = 30
+
+[[apps]]
+  identifier = "tote"
+  name = "Tote"
+  title = "Tote — Shared Weekly Grocery & Household Lists"
+  url = "/tote/"
+  weight = 40
