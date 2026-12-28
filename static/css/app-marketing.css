@@ -270,10 +270,10 @@ summary:focus-visible {
 }
 
 .hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
+  display: inline-grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(196px, 1fr);
+  align-items: stretch;
   gap: 14px;
   margin-bottom: 28px;
 }
@@ -281,12 +281,15 @@ summary:focus-visible {
 .btn-appstore {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 12px;
-  padding: 13px 24px;
+  min-height: 58px;
+  padding: 12px 24px;
   border-radius: 16px;
   background: var(--ink);
   color: #ffffff;
   font-weight: 600;
+  white-space: nowrap;
   box-shadow: 0 12px 26px rgba(15, 23, 42, 0.22);
   transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
 }
@@ -326,13 +329,16 @@ summary:focus-visible {
 .btn-primary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 14px 24px;
+  min-height: 58px;
+  padding: 12px 24px;
   border-radius: 16px;
   background: var(--ink);
   color: #ffffff;
   font-weight: 600;
   font-size: 0.96rem;
+  white-space: nowrap;
   box-shadow: 0 12px 26px rgba(15, 23, 42, 0.22);
   transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
 }
@@ -347,13 +353,16 @@ summary:focus-visible {
 .btn-secondary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
-  padding: 14px 22px;
+  min-height: 58px;
+  padding: 12px 24px;
   border-radius: 16px;
   background: var(--surface);
   color: var(--ink);
   font-weight: 600;
   font-size: 0.96rem;
+  white-space: nowrap;
   border: 1px solid var(--border);
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
   transition: transform 0.16s ease, border-color 0.16s ease;
@@ -1056,6 +1065,12 @@ summary:focus-visible {
 
   .hero {
     padding: 44px 0 32px;
+  }
+
+  .hero-actions {
+    grid-auto-flow: row;
+    grid-auto-columns: auto;
+    width: min(100%, 280px);
   }
 
   .section {
