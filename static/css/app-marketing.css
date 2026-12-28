@@ -272,9 +272,10 @@ summary:focus-visible {
 .hero-actions {
   display: inline-grid;
   grid-auto-flow: column;
-  grid-auto-columns: minmax(196px, 1fr);
+  grid-auto-columns: 1fr;
   align-items: stretch;
-  gap: 14px;
+  gap: 12px;
+  max-width: 100%;
   margin-bottom: 28px;
 }
 
@@ -282,10 +283,10 @@ summary:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  min-height: 58px;
-  padding: 12px 24px;
-  border-radius: 16px;
+  gap: 10px;
+  min-height: 54px;
+  padding: 10px 18px;
+  border-radius: 15px;
   background: var(--ink);
   color: #ffffff;
   font-weight: 600;
@@ -302,8 +303,8 @@ summary:focus-visible {
 }
 
 .btn-appstore svg {
-  width: 24px;
-  height: 24px;
+  width: 22px;
+  height: 22px;
   flex-shrink: 0;
 }
 
@@ -315,13 +316,13 @@ summary:focus-visible {
 }
 
 .btn-appstore-small {
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   font-weight: 500;
   opacity: 0.82;
 }
 
 .btn-appstore-large {
-  font-size: 1.05rem;
+  font-size: 1rem;
   font-weight: 700;
   letter-spacing: -0.015em;
 }
@@ -331,13 +332,13 @@ summary:focus-visible {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  min-height: 58px;
-  padding: 12px 24px;
-  border-radius: 16px;
+  min-height: 54px;
+  padding: 10px 18px;
+  border-radius: 15px;
   background: var(--ink);
   color: #ffffff;
   font-weight: 600;
-  font-size: 0.96rem;
+  font-size: 0.94rem;
   white-space: nowrap;
   box-shadow: 0 12px 26px rgba(15, 23, 42, 0.22);
   transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
@@ -355,13 +356,13 @@ summary:focus-visible {
   align-items: center;
   justify-content: center;
   gap: 6px;
-  min-height: 58px;
-  padding: 12px 24px;
-  border-radius: 16px;
+  min-height: 54px;
+  padding: 10px 18px;
+  border-radius: 15px;
   background: var(--surface);
   color: var(--ink);
   font-weight: 600;
-  font-size: 0.96rem;
+  font-size: 0.94rem;
   white-space: nowrap;
   border: 1px solid var(--border);
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
@@ -1068,9 +1069,37 @@ summary:focus-visible {
   }
 
   .hero-actions {
-    grid-auto-flow: row;
-    grid-auto-columns: auto;
-    width: min(100%, 280px);
+    gap: 10px;
+  }
+
+  .hero-actions .btn-appstore,
+  .hero-actions .btn-primary,
+  .hero-actions .btn-secondary {
+    min-height: 48px;
+    padding: 9px 14px;
+    border-radius: 14px;
+  }
+
+  .hero-actions .btn-appstore {
+    gap: 8px;
+  }
+
+  .hero-actions .btn-appstore svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .hero-actions .btn-appstore-small {
+    font-size: 0.62rem;
+  }
+
+  .hero-actions .btn-appstore-large {
+    font-size: 0.9rem;
+  }
+
+  .hero-actions .btn-primary,
+  .hero-actions .btn-secondary {
+    font-size: 0.86rem;
   }
 
   .section {
