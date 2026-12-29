@@ -87,6 +87,7 @@
 }
 
 .rescue-stage {
+  flex: 1;
   background: var(--surface-subtle);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
@@ -212,20 +213,21 @@
 
 /* Best Faces 2-photo -> 1-merged photo showcase */
 .faces-photo-flow {
+  flex: 1;
   background: var(--surface-subtle);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 14px;
+  padding: 16px;
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
 .faces-photo-sources {
-  flex: 0 0 40%;
+  flex: 0 0 38%;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .faces-photo-winner {
@@ -233,12 +235,20 @@
 }
 
 .rescue-shot-media--landscape {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 5 / 4;
+}
+
+.rescue-shot-media--landscape img {
+  object-position: center 26%;
+}
+
+.rescue-shot--compact .rescue-shot-media--landscape {
+  aspect-ratio: 16 / 10;
 }
 
 .rescue-shot--compact .rescue-shot-meta {
-  padding: 6px 8px;
-  gap: 3px;
+  padding: 5px 8px;
+  gap: 2px;
 }
 
 .rescue-shot--compact .rescue-badge {
