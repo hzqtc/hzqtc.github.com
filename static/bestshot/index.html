@@ -213,27 +213,33 @@
               <p>When someone blinks in every shot of a group burst, ShotPick aligns and blends open-eyed faces from the same burst using Apple Vision &amp; CoreImage.</p>
             </div>
 
-            <div class="faces-flow" aria-label="Best Faces group burst merge example">
-              <div class="faces-sources">
-                <div class="faces-mini-card">
-                  <div class="faces-mini-top">
-                    <span>Burst Shot 1</span>
-                    <span>Score: 59</span>
+            <div class="faces-photo-flow" aria-label="Best Faces group burst merge example">
+              <div class="faces-photo-sources">
+                <div class="rescue-shot rescue-shot--compact">
+                  <div class="rescue-shot-media rescue-shot-media--landscape">
+                    <img src="assets/best-faces-shot1.jpg" alt="Group burst shot 1 where the person on the right has eyes closed" loading="lazy">
+                    <span class="rescue-check rescue-check--empty" aria-hidden="true"></span>
                   </div>
-                  <div class="faces-pair">
-                    <span class="face-chip face-chip--open"><span class="face-dot"></span>Alex Open</span>
-                    <span class="face-chip face-chip--closed"><span class="face-dot"></span>Maya Blink</span>
+                  <div class="rescue-shot-meta">
+                    <span class="rescue-badge rescue-badge--red">Eyes Closed</span>
+                    <div class="rescue-score-line">
+                      <span>Shot 1</span>
+                      <span>Score: 59</span>
+                    </div>
                   </div>
                 </div>
 
-                <div class="faces-mini-card">
-                  <div class="faces-mini-top">
-                    <span>Burst Shot 2</span>
-                    <span>Score: 58</span>
+                <div class="rescue-shot rescue-shot--compact">
+                  <div class="rescue-shot-media rescue-shot-media--landscape">
+                    <img src="assets/best-faces-shot2.jpg" alt="Group burst shot 2 where the person on the left has eyes closed" loading="lazy">
+                    <span class="rescue-check rescue-check--empty" aria-hidden="true"></span>
                   </div>
-                  <div class="faces-pair">
-                    <span class="face-chip face-chip--closed"><span class="face-dot"></span>Alex Blink</span>
-                    <span class="face-chip face-chip--open"><span class="face-dot"></span>Maya Open</span>
+                  <div class="rescue-shot-meta">
+                    <span class="rescue-badge rescue-badge--red">Eyes Closed</span>
+                    <div class="rescue-score-line">
+                      <span>Shot 2</span>
+                      <span>Score: 58</span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -243,22 +249,20 @@
                 <span>Merge</span>
               </div>
 
-              <div class="faces-result">
-                <div class="faces-result-header">
+              <div class="rescue-shot rescue-shot--winner faces-photo-winner">
+                <div class="rescue-shot-media rescue-shot-media--landscape">
+                  <img src="assets/best-faces-merged.jpg" alt="Merged Best Faces photo with both friends smiling and eyes clearly open" loading="lazy">
+                  <span class="rescue-check" aria-hidden="true">&#10003;</span>
+                </div>
+                <div class="rescue-shot-meta">
                   <div class="faces-result-badges">
                     <span class="rescue-badge rescue-badge--purple">Best Faces</span>
                     <span class="rescue-badge rescue-badge--blue">All Eyes Open</span>
                   </div>
-                  <span class="faces-result-check" aria-hidden="true">&#10003;</span>
-                </div>
-                <div class="faces-pair">
-                  <span class="face-chip face-chip--open"><span class="face-dot"></span>Alex Open</span>
-                  <span class="face-chip face-chip--open"><span class="face-dot"></span>Maya Open</span>
-                </div>
-                <p class="faces-result-note">Eye-aligned, color-matched, and honestly re-scored on-device. Appears at the front of the burst only when it beats every organic shot.</p>
-                <div class="rescue-score-line">
-                  <span>Score: 91</span>
-                  <span>4.6 MB</span>
+                  <div class="rescue-score-line">
+                    <span>Score: 91</span>
+                    <span>4.6 MB</span>
+                  </div>
                 </div>
               </div>
             </div>
