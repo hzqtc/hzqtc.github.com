@@ -25,6 +25,7 @@
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a class="nav-hide-mobile" href="#screenshots">Tour</a>
+        <a class="nav-hide-mobile" href="#rescue">2.0 Rescue</a>
         <a href="#features">Features</a>
         <a class="nav-hide-mobile" href="#pricing">Pricing</a>
         <a href="support.html">Support</a>
@@ -41,7 +42,7 @@
         <div class="hero-app-lockup">
           <img class="hero-icon" src="assets/app-icon.png" alt="ShotPick app icon" width="84" height="84">
         </div>
-        <div class="hero-badge">100% Offline &middot; No Subscriptions &middot; iPhone &amp; iPad</div>
+        <div class="hero-badge">New in 2.0 &middot; 100% Offline &middot; No Subscriptions &middot; iPhone &amp; iPad</div>
         <h1>Keep your best photo.<br><span class="hero-highlight">Clear the rest in seconds.</span></h1>
         <p class="hero-subtitle">
           Took 10 photos of the same moment just to get one great shot? ShotPick groups near-duplicate bursts on-device,
@@ -83,8 +84,8 @@
           <article class="framed-card framed-card--indigo">
             <div class="framed-copy">
               <span class="framed-pill">Smart Best-Shot AI</span>
-              <h3>Spots your sharpest smile automatically</h3>
-              <p>Instant badges for Best Shot, All Eyes Open, Favorite, and Blink warnings &mdash; plus auto-cropped face previews on every card.</p>
+              <h3>Spots your sharpest smile &amp; distinct poses</h3>
+              <p>Instant badges for Best Shot, Best in Pose, Best in Angle, All Eyes Open, and Blink warnings &mdash; plus auto-cropped face previews and optional quality scores.</p>
             </div>
             <div class="device-frame device-frame--iphone">
               <img src="assets/iphone-cluster.jpg" alt="ShotPick moment grid showing Best Shot, Favorite, Strong Pick, All Eyes Open, and Eyes Closed badges with face crops" loading="eager">
@@ -142,6 +143,147 @@
       </div>
     </section>
 
+    <!-- New in 2.0: On-Device Photo Rescue -->
+    <section id="rescue" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">New in ShotPick 2.0</div>
+          <h2>Rescue imperfect moments &mdash; 100% on-device</h2>
+          <p>When no single shot in a burst is a clear winner, ShotPick 2.0 can pull a sharper frame from your Live Photos or merge open eyes across a group burst &mdash; privately on your device.</p>
+        </div>
+
+        <div class="rescue-grid">
+          <!-- Best Frame Example -->
+          <article class="rescue-card">
+            <div class="rescue-card-head">
+              <div class="rescue-title-row">
+                <h3>Best Frame</h3>
+                <span class="rescue-badge rescue-badge--purple">Live Photo Rescue</span>
+                <span class="pro-pill">Pro</span>
+              </div>
+              <p>Scans the hidden video track inside your Live Photos to surface a sharper, open-eyed frame right at the front of the moment.</p>
+            </div>
+
+            <div class="rescue-stage" aria-label="Best Frame before and after example">
+              <div class="rescue-shot">
+                <div class="rescue-shot-media">
+                  <img src="assets/best-frame-before.jpg" alt="Original Live Photo still with eyes closed" loading="lazy">
+                  <span class="rescue-check rescue-check--empty" aria-hidden="true"></span>
+                </div>
+                <div class="rescue-shot-meta">
+                  <span class="rescue-badge rescue-badge--red">Eyes Closed</span>
+                  <div class="rescue-score-line">
+                    <span>Score: 54</span>
+                    <span>4.0 MB</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="rescue-arrow" aria-hidden="true">
+                &rarr;
+                <span>Live Clip</span>
+              </div>
+
+              <div class="rescue-shot rescue-shot--winner">
+                <div class="rescue-shot-media">
+                  <img src="assets/best-frame-after.jpg" alt="Rescued Best Frame from the Live Photo with eyes open and sharp smile" loading="lazy">
+                  <span class="rescue-check" aria-hidden="true">&#10003;</span>
+                </div>
+                <div class="rescue-shot-meta">
+                  <span class="rescue-badge rescue-badge--purple">Best Frame</span>
+                  <div class="rescue-score-line">
+                    <span>Score: 93</span>
+                    <span>4.2 MB</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <p class="rescue-footnote">Only appears when no existing photo is a clear winner and the rescued frame scores strictly higher. Saved safely to Apple Photos before cleanup.</p>
+          </article>
+
+          <!-- Best Faces Example -->
+          <article class="rescue-card">
+            <div class="rescue-card-head">
+              <div class="rescue-title-row">
+                <h3>Best Faces</h3>
+                <span class="rescue-badge rescue-badge--purple">Group Photo Merge</span>
+                <span class="pro-pill">Pro</span>
+              </div>
+              <p>When someone blinks in every shot of a group burst, ShotPick aligns and blends open-eyed faces from the same burst using Apple Vision &amp; CoreImage.</p>
+            </div>
+
+            <div class="faces-flow" aria-label="Best Faces group burst merge example">
+              <div class="faces-sources">
+                <div class="faces-mini-card">
+                  <div class="faces-mini-top">
+                    <span>Burst Shot 1</span>
+                    <span>Score: 59</span>
+                  </div>
+                  <div class="faces-pair">
+                    <span class="face-chip face-chip--open"><span class="face-dot"></span>Alex Open</span>
+                    <span class="face-chip face-chip--closed"><span class="face-dot"></span>Maya Blink</span>
+                  </div>
+                </div>
+
+                <div class="faces-mini-card">
+                  <div class="faces-mini-top">
+                    <span>Burst Shot 2</span>
+                    <span>Score: 58</span>
+                  </div>
+                  <div class="faces-pair">
+                    <span class="face-chip face-chip--closed"><span class="face-dot"></span>Alex Blink</span>
+                    <span class="face-chip face-chip--open"><span class="face-dot"></span>Maya Open</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="rescue-arrow" aria-hidden="true">
+                &rarr;
+                <span>Merge</span>
+              </div>
+
+              <div class="faces-result">
+                <div class="faces-result-header">
+                  <div class="faces-result-badges">
+                    <span class="rescue-badge rescue-badge--purple">Best Faces</span>
+                    <span class="rescue-badge rescue-badge--blue">All Eyes Open</span>
+                  </div>
+                  <span class="faces-result-check" aria-hidden="true">&#10003;</span>
+                </div>
+                <div class="faces-pair">
+                  <span class="face-chip face-chip--open"><span class="face-dot"></span>Alex Open</span>
+                  <span class="face-chip face-chip--open"><span class="face-dot"></span>Maya Open</span>
+                </div>
+                <p class="faces-result-note">Eye-aligned, color-matched, and honestly re-scored on-device. Appears at the front of the burst only when it beats every organic shot.</p>
+                <div class="rescue-score-line">
+                  <span>Score: 91</span>
+                  <span>4.6 MB</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="rescue-footnote">Strict pose &amp; angle compatibility checks prevent unnatural blends. Enabled by default for Pro users and toggleable anytime in Settings.</p>
+          </article>
+        </div>
+
+        <div class="whats-new-strip">
+          <div class="whats-new-item">
+            <h4>Prefer Distinct Shots <span class="rescue-badge rescue-badge--blue">Default On</span></h4>
+            <p>Keeps the <strong>Best in Pose</strong> or <strong>Best in Angle</strong> across a burst instead of only picking near-identical clones.</p>
+          </div>
+          <div class="whats-new-item">
+            <h4>Transparent Photo Scores <span class="pro-pill">Pro</span></h4>
+            <p>Optional <strong>Score: xx</strong> readout on photo cards and Side-by-Side view, with improved contrast so standout shots clearly separate from soft ones.</p>
+          </div>
+          <div class="whats-new-item">
+            <h4>Smarter Smile Blink Tolerance</h4>
+            <p>Genuine big smiles that naturally squint the eyes are no longer penalized as blinks, alongside redesigned <strong>Photo Preferences</strong> and sort/filter controls.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Features -->
     <section id="features" class="section">
       <div class="container">
@@ -160,7 +302,7 @@
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#128065;&#65039;</div>
             <h3>Smart Blink &amp; Smile Ranking</h3>
-            <p>Detects closed eyes while tolerating natural smiling squints, with tunable blink sensitivity and customizable Default Keep Rules.</p>
+            <p>Detects closed eyes without penalizing genuine smiling squints, with tunable blink sensitivity, <strong>Prefer Distinct Shots</strong>, and customizable <strong>Photo Preferences</strong>.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#10084;&#65039;</div>
@@ -216,9 +358,9 @@
             <p class="price-note">One-time purchase &middot; No recurring fees</p>
             <ul class="price-list">
               <li><span class="check-icon">&#10003;</span> Unlimited moment cleanups forever</li>
-              <li><span class="check-icon">&#10003;</span> Apple Family Sharing included</li>
-              <li><span class="check-icon">&#10003;</span> Works on both iPhone and iPad</li>
-              <li><span class="check-icon">&#10003;</span> Stays 100% offline after unlock</li>
+              <li><span class="check-icon">&#10003;</span> <strong>Best Frame</strong> Live Photo rescue &amp; <strong>Best Faces</strong> merge</li>
+              <li><span class="check-icon">&#10003;</span> Optional <strong>Score: xx</strong> quality scores on every photo</li>
+              <li><span class="check-icon">&#10003;</span> Apple Family Sharing on iPhone &amp; iPad &middot; 100% offline</li>
             </ul>
           </div>
         </div>
