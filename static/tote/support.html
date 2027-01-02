@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="../css/app-marketing.css">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="support">
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
@@ -18,11 +18,11 @@
         <span>Tote</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a class="nav-hide-mobile" href="index.html#features">Features</a>
-        <a class="nav-hide-mobile" href="index.html#pricing">Pricing</a>
-        <a href="support.html" aria-current="page">Support</a>
-        <a href="privacy.html">Privacy</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a class="nav-hide-mobile" href="index.html#features" data-i18n="nav.features">Features</a>
+        <a class="nav-hide-mobile" href="index.html#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="support.html" aria-current="page" data-i18n="nav.support">Support</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
       </nav>
     </div>
   </header>
@@ -30,8 +30,8 @@
   <main>
     <section class="page-hero">
       <div class="container-narrow">
-        <h1>Support &amp; FAQ</h1>
-        <p>Everything you need to know about using Tote on iPhone and iPad.</p>
+        <h1 data-i18n="support.title">Support &amp; FAQ</h1>
+        <p data-i18n="support.subtitle">Everything you need to know about using Tote on iPhone and iPad.</p>
       </div>
     </section>
 
@@ -39,56 +39,56 @@
       <div class="container-narrow">
         <div class="support-contact-box">
           <div>
-            <h2>Need help or have feedback?</h2>
-            <p>Send us an email and we&rsquo;ll get back to you as soon as possible.</p>
+            <h2 data-i18n="support.contactTitle">Need help or have feedback?</h2>
+            <p data-i18n="support.contactDesc">Send us an email and we&rsquo;ll get back to you as soon as possible.</p>
           </div>
-          <a class="btn-light" href="mailto:glanceiossupport@gmail.com?subject=Tote%20Support">Email Support</a>
+          <a class="btn-light" href="mailto:glanceiossupport@gmail.com?subject=Tote%20Support" data-i18n="support.emailBtn">Email Support</a>
         </div>
 
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>Is Tote free? What&rsquo;s included in Tote Pro?</summary>
-            <p>Tote is free to download and includes up to <strong>2 owned lists</strong>, full weekly planning (1&ndash;5 weeks), recurring staples, 1-tap usuals, interactive widgets, Siri &amp; Shortcuts, personal iCloud sync across your devices, and joining unlimited shared lists for free. <strong>Tote Pro</strong> is a single <strong>$4.99 one-time purchase</strong> (no subscription, Apple Family Sharing included) that unlocks initiating iCloud shared lists, unlimited lists, custom aisle ordering &amp; hiding, 24 regional store icons, custom emoji/monogram icons, all 18 list colors, 20 list icons, and 8 app icons. You can restore your purchase anytime from <strong>Settings &rarr; Plan</strong>.</p>
+            <summary data-i18n="faq.q1">Is Tote free? What&rsquo;s included in Tote Pro?</summary>
+            <p data-i18n-html="faq.a1">Tote is free to download and includes up to <strong>2 owned lists</strong>, full weekly planning (1&ndash;5 weeks), recurring staples, 1-tap usuals, interactive widgets, Siri &amp; Shortcuts, personal iCloud sync across your devices, and joining unlimited shared lists for free. <strong>Tote Pro</strong> is a single <strong>$4.99 one-time purchase</strong> (no subscription, Apple Family Sharing included) that unlocks initiating iCloud shared lists, unlimited lists, custom aisle ordering &amp; hiding, 24 regional store icons, custom emoji/monogram icons, all 18 list colors, 20 list icons, and 8 app icons. You can restore your purchase anytime from <strong>Settings &rarr; Plan</strong>.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How does week-by-week planning work in Tote?</summary>
-            <p>Every item belongs to a calendar week &mdash; <strong>This Week</strong>, <strong>Next Week</strong>, or up to <strong>In 4 Weeks</strong>. You can choose whether weeks start on Sunday, Monday, or your system default, and choose how many weeks to show (1&ndash;5) in <strong>Settings &rarr; Schedule</strong>. If an item isn&rsquo;t checked off before the week ends, it automatically rolls into This Week with a <em>Carried over</em> label so nothing gets forgotten.</p>
+            <summary data-i18n="faq.q2">How does week-by-week planning work in Tote?</summary>
+            <p data-i18n-html="faq.a2">Every item belongs to a calendar week &mdash; <strong>This Week</strong>, <strong>Next Week</strong>, or up to <strong>In 4 Weeks</strong>. You can choose whether weeks start on Sunday, Monday, or your system default, and choose how many weeks to show (1&ndash;5) in <strong>Settings &rarr; Schedule</strong>. If an item isn&rsquo;t checked off before the week ends, it automatically rolls into This Week with a <em>Carried over</em> label so nothing gets forgotten.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How do recurring items and future projections work?</summary>
-            <p>When you set an item to repeat (weekly, every 2&ndash;4 weeks, monthly, quarterly, or a custom interval), Tote automatically shows upcoming occurrences in future week tabs even before you check off this week&rsquo;s item. When you defer a recurring item, you can choose <strong>This Time Only</strong> to keep your regular cadence, or <strong>This &amp; All Future Occurrences</strong> to shift the entire schedule.</p>
+            <summary data-i18n="faq.q3">How do recurring items and future projections work?</summary>
+            <p data-i18n-html="faq.a3">When you set an item to repeat (weekly, every 2&ndash;4 weeks, monthly, quarterly, or a custom interval), Tote automatically shows upcoming occurrences in future week tabs even before you check off this week&rsquo;s item. When you defer a recurring item, you can choose <strong>This Time Only</strong> to keep your regular cadence, or <strong>This &amp; All Future Occurrences</strong> to shift the entire schedule.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How does Quick Add detect quantities and store aisles?</summary>
-            <p>Type naturally into the floating Quick Add bar &mdash; for example, <code>2 gal whole milk</code>, <code>4x avocados</code>, <code>2瓶牛奶</code>, <code>500g鸡肉</code>, or <code>2 botellas de leche</code>. Tote automatically extracts the quantity, classifies the item into one of 26 store aisles, and previews both right inside the bar before you tap Add. Frequently completed items also appear as 1-tap chips right above Quick Add.</p>
+            <summary data-i18n="faq.q4">How does Quick Add detect quantities and store aisles?</summary>
+            <p data-i18n-html="faq.a4">Type naturally into the floating Quick Add bar &mdash; for example, <code>2 gal whole milk</code>, <code>4x avocados</code>, <code>2瓶牛奶</code>, <code>500g鸡肉</code>, or <code>2 botellas de leche</code>. Tote automatically extracts the quantity, classifies the item into one of 26 store aisles, and previews both right inside the bar before you tap Add. Frequently completed items also appear as 1-tap chips right above Quick Add.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How do Home Screen widgets and Siri &amp; Shortcuts work?</summary>
-            <p>Add a Tote widget to your Home Screen or Lock Screen to view and check off this week&rsquo;s items without opening the app. You can also say <em>&ldquo;Add milk to Tote&rdquo;</em> with Siri or build custom Shortcuts automations using Tote&rsquo;s built-in actions.</p>
+            <summary data-i18n="faq.q5">How do Home Screen widgets and Siri &amp; Shortcuts work?</summary>
+            <p data-i18n-html="faq.a5">Add a Tote widget to your Home Screen or Lock Screen to view and check off this week&rsquo;s items without opening the app. You can also say <em>&ldquo;Add milk to Tote&rdquo;</em> with Siri or build custom Shortcuts automations using Tote&rsquo;s built-in actions.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How do I share a list with family or roommates?</summary>
-            <p>Open any list and tap the settings slider icon in the top right, then tap <strong>Share List</strong>. Tote uses Apple&rsquo;s native iCloud sharing sheet so you can send a private link via Messages, Mail, or AirDrop and choose <strong>Can Edit</strong> or <strong>View Only</strong> permissions. Ask your invitee to install Tote, sign in to iCloud, and open the link to join automatically.</p>
+            <summary data-i18n="faq.q6">How do I share a list with family or roommates?</summary>
+            <p data-i18n-html="faq.a6">Open any list and tap the settings slider icon in the top right, then tap <strong>Share List</strong>. Tote uses Apple&rsquo;s native iCloud sharing sheet so you can send a private link via Messages, Mail, or AirDrop and choose <strong>Can Edit</strong> or <strong>View Only</strong> permissions. Ask your invitee to install Tote, sign in to iCloud, and open the link to join automatically.</p>
           </details>
 
           <details class="faq-item">
-            <summary>Does Tote work offline in grocery stores with weak signal?</summary>
-            <p>Yes. All lists and items are saved locally on your device first, so checking off items, adding new ones, and deferring across weeks always work offline. Pending changes sync automatically to iCloud as soon as your connection returns.</p>
+            <summary data-i18n="faq.q7">Does Tote work offline in grocery stores with weak signal?</summary>
+            <p data-i18n="faq.a7">Yes. All lists and items are saved locally on your device first, so checking off items, adding new ones, and deferring across weeks always work offline. Pending changes sync automatically to iCloud as soon as your connection returns.</p>
           </details>
 
           <details class="faq-item">
-            <summary>Which languages are supported?</summary>
-            <p>Tote supports <strong>English</strong>, <strong>Spanish</strong>, <strong>French</strong>, <strong>German</strong>, <strong>Japanese</strong>, <strong>Simplified Chinese</strong>, and <strong>Traditional Chinese</strong> &mdash; including both the interface and smart Quick Add item/quantity recognition. You can follow your device language or pick a language anytime in <strong>Settings &rarr; Language</strong>.</p>
+            <summary data-i18n="faq.q8">Which languages are supported?</summary>
+            <p data-i18n-html="faq.a8">Tote supports <strong>English</strong>, <strong>Spanish</strong>, <strong>French</strong>, <strong>German</strong>, <strong>Japanese</strong>, <strong>Simplified Chinese</strong>, and <strong>Traditional Chinese</strong> &mdash; including both the interface and smart Quick Add item/quantity recognition. You can follow your device language or pick a language anytime in <strong>Settings &rarr; Language</strong>.</p>
           </details>
 
           <details class="faq-item">
-            <summary>What devices and iOS versions are supported?</summary>
-            <p>Tote requires <strong>iOS 18.0 or later</strong> on iPhone, or <strong>iPadOS 18.0 or later</strong> on iPad.</p>
+            <summary data-i18n="faq.q9">What devices and iOS versions are supported?</summary>
+            <p data-i18n-html="faq.a9">Tote requires <strong>iOS 18.0 or later</strong> on iPhone, or <strong>iPadOS 18.0 or later</strong> on iPad.</p>
           </details>
         </div>
       </div>
@@ -97,15 +97,17 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>&copy; 2027 Tote. All rights reserved.</div>
+      <div data-i18n="footer.copy">&copy; 2027 Tote. All rights reserved.</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support &amp; FAQ</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
-        <a href="mailto:glanceiossupport@gmail.com?subject=Tote%20Support">Contact</a>
+        <a href="index.html" data-i18n="footer.home">Home</a>
+        <a href="support.html" data-i18n="footer.support">Support &amp; FAQ</a>
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="footer.terms">Terms of Use (EULA)</a>
+        <a href="mailto:glanceiossupport@gmail.com?subject=Tote%20Support" data-i18n="footer.contact">Contact</a>
       </div>
     </div>
   </footer>
+  <script src="i18n.js"></script>
+  <script src="../js/app-i18n.js"></script>
 </body>
 </html>

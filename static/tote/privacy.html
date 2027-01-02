@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="../css/app-marketing.css">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="privacy">
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
@@ -18,11 +18,11 @@
         <span>Tote</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a class="nav-hide-mobile" href="index.html#features">Features</a>
-        <a class="nav-hide-mobile" href="index.html#pricing">Pricing</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a class="nav-hide-mobile" href="index.html#features" data-i18n="nav.features">Features</a>
+        <a class="nav-hide-mobile" href="index.html#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+        <a href="privacy.html" aria-current="page" data-i18n="nav.privacy">Privacy</a>
       </nav>
     </div>
   </header>
@@ -30,8 +30,8 @@
   <main>
     <section class="page-hero">
       <div class="container-narrow">
-        <h1>Privacy Policy</h1>
-        <p>Last updated: December 28, 2026</p>
+        <h1 data-i18n="privacy.title">Privacy Policy</h1>
+        <p data-i18n="privacy.updated">Last updated: December 28, 2026</p>
       </div>
     </section>
 
@@ -39,35 +39,35 @@
       <div class="container-narrow">
         <article class="doc-card">
           <div class="summary-callout">
-            <strong>The short version</strong>
-            <p>Tote does not collect, sell, or share your personal data. Your grocery lists live on your device and sync exclusively through your own Apple iCloud account.</p>
+            <strong data-i18n="privacy.shortVersion">The short version</strong>
+            <p data-i18n="privacy.summary">Tote does not collect, sell, or share your personal data. Your grocery lists live on your device and sync exclusively through your own Apple iCloud account.</p>
           </div>
 
-          <h2>1. Local Storage &amp; iCloud Sync</h2>
-          <p>Tote stores your grocery lists, items, notes, and recurrence schedules locally on your device so the app works reliably offline. If you are signed in to iCloud, Tote syncs your lists across your Apple devices using Apple&rsquo;s private CloudKit database.</p>
+          <h2 data-i18n="privacy.h1">1. Local Storage &amp; iCloud Sync</h2>
+          <p data-i18n="privacy.p1">Tote stores your grocery lists, items, notes, and recurrence schedules locally on your device so the app works reliably offline. If you are signed in to iCloud, Tote syncs your lists across your Apple devices using Apple&rsquo;s private CloudKit database.</p>
           <ul>
-            <li>We do not operate our own servers and cannot read, access, or export your lists.</li>
-            <li>When you explicitly share a list with someone using Apple&rsquo;s iCloud sharing sheet, that list&rsquo;s items and participant display names are shared only with the people you invite through Apple CloudKit.</li>
-            <li>You can stop sharing or delete a list at any time from <em>List Settings</em>.</li>
+            <li data-i18n="privacy.li1">We do not operate our own servers and cannot read, access, or export your lists.</li>
+            <li data-i18n="privacy.li2">When you explicitly share a list with someone using Apple&rsquo;s iCloud sharing sheet, that list&rsquo;s items and participant display names are shared only with the people you invite through Apple CloudKit.</li>
+            <li data-i18n-html="privacy.li3">You can stop sharing or delete a list at any time from <em>List Settings</em>.</li>
           </ul>
 
-          <h2>2. App Preferences &amp; In-App Purchases</h2>
-          <p>Tote saves lightweight settings &mdash; such as your chosen Light/Dark appearance, preferred app language, and aisle layout &mdash; locally on your device using iOS <code>UserDefaults</code>. Optional one-time purchases (Tote Pro) and purchase restoration are handled exclusively by Apple&rsquo;s App Store and StoreKit; we never see, process, or store your payment information.</p>
+          <h2 data-i18n="privacy.h2">2. App Preferences &amp; In-App Purchases</h2>
+          <p data-i18n-html="privacy.p2">Tote saves lightweight settings &mdash; such as your chosen Light/Dark appearance, preferred app language, and aisle layout &mdash; locally on your device using iOS <code>UserDefaults</code>. Optional one-time purchases (Tote Pro) and purchase restoration are handled exclusively by Apple&rsquo;s App Store and StoreKit; we never see, process, or store your payment information.</p>
 
-          <h2>3. Zero Analytics, Ads, or Third-Party SDKs</h2>
-          <p>Tote contains no advertising networks, no third-party analytics or crash-reporting SDKs, and no cross-app tracking. We do not collect device identifiers, usage telemetry, or location data.</p>
+          <h2 data-i18n="privacy.h3">3. Zero Analytics, Ads, or Third-Party SDKs</h2>
+          <p data-i18n="privacy.p3">Tote contains no advertising networks, no third-party analytics or crash-reporting SDKs, and no cross-app tracking. We do not collect device identifiers, usage telemetry, or location data.</p>
 
-          <h2>4. Support Communications</h2>
-          <p>If you choose to contact us by email at <a href="mailto:glanceiossupport@gmail.com">glanceiossupport@gmail.com</a>, we will only use your email address and message content to respond to your support request and will not share it with third parties.</p>
+          <h2 data-i18n="privacy.h4">4. Support Communications</h2>
+          <p data-i18n-html="privacy.p4">If you choose to contact us by email at <a href="mailto:glanceiossupport@gmail.com">glanceiossupport@gmail.com</a>, we will only use your email address and message content to respond to your support request and will not share it with third parties.</p>
 
-          <h2>5. Children&rsquo;s Privacy</h2>
-          <p>Because Tote does not collect personal information on external servers, it does not knowingly collect personal data from children or anyone else.</p>
+          <h2 data-i18n="privacy.h5">5. Children&rsquo;s Privacy</h2>
+          <p data-i18n="privacy.p5">Because Tote does not collect personal information on external servers, it does not knowingly collect personal data from children or anyone else.</p>
 
-          <h2>6. Changes to This Policy</h2>
-          <p>If we update this Privacy Policy in the future, we will post the revised version on this page and update the &ldquo;Last updated&rdquo; date above.</p>
+          <h2 data-i18n="privacy.h6">6. Changes to This Policy</h2>
+          <p data-i18n="privacy.p6">If we update this Privacy Policy in the future, we will post the revised version on this page and update the &ldquo;Last updated&rdquo; date above.</p>
 
-          <h2>7. Contact</h2>
-          <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:glanceiossupport@gmail.com?subject=Tote%20Privacy">glanceiossupport@gmail.com</a>.</p>
+          <h2 data-i18n="privacy.h7">7. Contact</h2>
+          <p data-i18n-html="privacy.p7">If you have any questions about this Privacy Policy, please contact us at <a href="mailto:glanceiossupport@gmail.com?subject=Tote%20Privacy">glanceiossupport@gmail.com</a>.</p>
         </article>
       </div>
     </section>
@@ -75,15 +75,17 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>&copy; 2027 Tote. All rights reserved.</div>
+      <div data-i18n="footer.copy">&copy; 2027 Tote. All rights reserved.</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support &amp; FAQ</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
-        <a href="mailto:glanceiossupport@gmail.com?subject=Tote%20Support">Contact</a>
+        <a href="index.html" data-i18n="footer.home">Home</a>
+        <a href="support.html" data-i18n="footer.support">Support &amp; FAQ</a>
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="footer.terms">Terms of Use (EULA)</a>
+        <a href="mailto:glanceiossupport@gmail.com?subject=Tote%20Support" data-i18n="footer.contact">Contact</a>
       </div>
     </div>
   </footer>
+  <script src="i18n.js"></script>
+  <script src="../js/app-i18n.js"></script>
 </body>
 </html>

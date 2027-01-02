@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="../css/app-marketing.css">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="support">
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
@@ -19,11 +19,11 @@
         <span>ShotPick</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a class="nav-hide-mobile" href="index.html#features">Features</a>
-        <a class="nav-hide-mobile" href="index.html#pricing">Pricing</a>
-        <a href="support.html" aria-current="page">Support</a>
-        <a href="privacy.html">Privacy</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a class="nav-hide-mobile" href="index.html#features" data-i18n="nav.features">Features</a>
+        <a class="nav-hide-mobile" href="index.html#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="support.html" aria-current="page" data-i18n="nav.support">Support</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
       </nav>
     </div>
   </header>
@@ -31,8 +31,8 @@
   <main>
     <section class="page-hero">
       <div class="container-narrow">
-        <h1>Support &amp; FAQ</h1>
-        <p>Everything you need to know about using ShotPick on iPhone and iPad.</p>
+        <h1 data-i18n="support.title">Support &amp; FAQ</h1>
+        <p data-i18n="support.subtitle">Everything you need to know about using ShotPick on iPhone and iPad.</p>
       </div>
     </section>
 
@@ -40,56 +40,56 @@
       <div class="container-narrow">
         <div class="support-contact-box">
           <div>
-            <h2>Need help or have feedback?</h2>
-            <p>Send us an email and we&rsquo;ll get back to you as soon as possible.</p>
+            <h2 data-i18n="support.contactTitle">Need help or have feedback?</h2>
+            <p data-i18n="support.contactDesc">Send us an email and we&rsquo;ll get back to you as soon as possible.</p>
           </div>
-          <a class="btn-light" href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Support">Email Support</a>
+          <a class="btn-light" href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Support" data-i18n="support.emailBtn">Email Support</a>
         </div>
 
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>How is ShotPick different from Apple Photos&rsquo; built-in Duplicates album?</summary>
-            <p>Apple Photos&rsquo; built-in Duplicates view only detects exact or near-identical copies of the same image file. ShotPick goes further by grouping similar bursts, retakes, and slightly different poses taken during the same moment &mdash; then ranks them by sharpness, composition, exposure, open eyes, and smiles so you can keep the best frame in seconds.</p>
+            <summary data-i18n="support.faq1.q">How is ShotPick different from Apple Photos&rsquo; built-in Duplicates album?</summary>
+            <p data-i18n="support.faq1.a">Apple Photos&rsquo; built-in Duplicates view only detects exact or near-identical copies of the same image file. ShotPick goes further by grouping similar bursts, retakes, and slightly different poses taken during the same moment &mdash; then ranks them by sharpness, composition, exposure, open eyes, and smiles so you can keep the best frame in seconds.</p>
           </details>
 
           <details class="faq-item">
-            <summary>Where do deleted photos go? Can I undo a deletion?</summary>
-            <p>ShotPick never permanently erases photos immediately. Any photo you delete is moved to Apple Photos&rsquo; standard <strong>Recently Deleted</strong> album, where it stays recoverable for 30 days. Apple Photos also asks for your confirmation before moving photos to Recently Deleted.</p>
+            <summary data-i18n="support.faq2.q">Where do deleted photos go? Can I undo a deletion?</summary>
+            <p data-i18n-html="support.faq2.a">ShotPick never permanently erases photos immediately. Any photo you delete is moved to Apple Photos&rsquo; standard <strong>Recently Deleted</strong> album, where it stays recoverable for 30 days. Apple Photos also asks for your confirmation before moving photos to Recently Deleted.</p>
           </details>
 
           <details class="faq-item">
-            <summary>Does ShotPick really work 100% offline?</summary>
-            <p>Yes. All similarity clustering, sharpness analysis, and face/blink/smile scoring run locally on your iPhone or iPad using Apple&rsquo;s Vision framework &mdash; even in Airplane Mode. ShotPick has no cloud backend, no accounts, and no tracking SDKs. The only times your device uses the network are when unlocking/restoring ShotPick Pro through Apple&rsquo;s App Store, or if you explicitly tap <strong>iCloud HD</strong> to fetch an iCloud-only photo from your own iCloud Photos library.</p>
+            <summary data-i18n="support.faq3.q">Does ShotPick really work 100% offline?</summary>
+            <p data-i18n-html="support.faq3.a">Yes. All similarity clustering, sharpness analysis, and face/blink/smile scoring run locally on your iPhone or iPad using Apple&rsquo;s Vision framework &mdash; even in Airplane Mode. ShotPick has no cloud backend, no accounts, and no tracking SDKs. The only times your device uses the network are when unlocking/restoring ShotPick Pro through Apple&rsquo;s App Store, or if you explicitly tap <strong>iCloud HD</strong> to fetch an iCloud-only photo from your own iCloud Photos library.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How do Best Frame and Best Faces work? Are they private?</summary>
-            <p><strong>Best Frame</strong> inspects the video track already stored inside your Live Photos to find a sharper, open-eyed moment when no organic photo in a burst is a clear winner. <strong>Best Faces</strong> combines compatible open-eyed faces from other frames of the same group burst when no single photo has everyone&rsquo;s eyes open. Both run <strong>100% on-device</strong> using Apple Vision and CoreImage, only appear at the front of a moment when they pass strict quality and naturalness checks, and are saved safely to Apple Photos before any unselected shots are moved to Recently Deleted. Everyone can preview both right inside any moment (toggleable in <strong>Settings &rarr; Photo Rescue</strong>); saving or sharing rescued photos requires <strong>ShotPick Pro</strong>.</p>
+            <summary data-i18n="support.faq4.q">How do Best Frame and Best Faces work? Are they private?</summary>
+            <p data-i18n-html="support.faq4.a"><strong>Best Frame</strong> inspects the video track already stored inside your Live Photos to find a sharper, open-eyed moment when no organic photo in a burst is a clear winner. <strong>Best Faces</strong> combines compatible open-eyed faces from other frames of the same group burst when no single photo has everyone&rsquo;s eyes open. Both run <strong>100% on-device</strong> using Apple Vision and CoreImage, only appear at the front of a moment when they pass strict quality and naturalness checks, and are saved safely to Apple Photos before any unselected shots are moved to Recently Deleted. Everyone can preview both right inside any moment (toggleable in <strong>Settings &rarr; Photo Rescue</strong>); saving or sharing rescued photos requires <strong>ShotPick Pro</strong>.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How can I customize which photos are automatically selected to keep?</summary>
-            <p>Open <strong>Settings</strong> (gear icon in the top right) to tune <strong>Photo Grouping</strong> similarity, <strong>Blink Detection</strong> sensitivity (Relaxed, Balanced, or Strict), <strong>Photo Rescue</strong> (Best Frame &amp; Best Faces), and <strong>Photo Preferences</strong> &mdash; including Prefer Distinct Shots, All Eyes Open, Minimum Smile, Minimum Sharpness, Minimum Aesthetic, Always Keep Favorites, Always Keep Edited Photos, and Show Photo Scores.</p>
+            <summary data-i18n="support.faq5.q">How can I customize which photos are automatically selected to keep?</summary>
+            <p data-i18n-html="support.faq5.a">Open <strong>Settings</strong> (gear icon in the top right) to tune <strong>Photo Grouping</strong> similarity, <strong>Blink Detection</strong> sensitivity (Relaxed, Balanced, or Strict), <strong>Photo Rescue</strong> (Best Frame &amp; Best Faces), and <strong>Photo Preferences</strong> &mdash; including Prefer Distinct Shots, All Eyes Open, Minimum Smile, Minimum Sharpness, Minimum Aesthetic, Always Keep Favorites, Always Keep Edited Photos, and Show Photo Scores.</p>
           </details>
 
           <details class="faq-item">
-            <summary>Can I adjust which photos belong in a group?</summary>
-            <p>Yes. Inside any moment, tap the <strong>&hellip;</strong> menu in the bottom bar to add photos from your library, move selected shots to another nearby moment, exclude them from all groups without deleting them, or mark a moment as Reviewed/Pending. You can also move or exclude individual shots from the full-screen photo viewer.</p>
+            <summary data-i18n="support.faq6.q">Can I adjust which photos belong in a group?</summary>
+            <p data-i18n-html="support.faq6.a">Yes. Inside any moment, tap the <strong>&hellip;</strong> menu in the bottom bar to add photos from your library, move selected shots to another nearby moment, exclude them from all groups without deleting them, or mark a moment as Reviewed/Pending. You can also move or exclude individual shots from the full-screen photo viewer.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How does pricing work? Is there a subscription?</summary>
-            <p>There is no subscription. Scanning, browsing, and comparing photos are always unlimited and free, and you get <strong>5 free moment cleanups</strong> to try the full experience. <strong>ShotPick Pro</strong> is a single one-time purchase ($5.99 USD, regional pricing varies) that unlocks unlimited cleanups forever, <strong>Best Frame</strong> Live Photo rescue, <strong>Best Faces</strong> group photo merge, photo quality scores, and custom quality &amp; grouping thresholds on both iPhone and iPad, with <strong>Apple Family Sharing</strong> included.</p>
+            <summary data-i18n="support.faq7.q">How does pricing work? Is there a subscription?</summary>
+            <p data-i18n-html="support.faq7.a">There is no subscription. Scanning, browsing, and comparing photos are always unlimited and free, and you get <strong>5 free moment cleanups</strong> to try the full experience. <strong>ShotPick Pro</strong> is a single one-time purchase ($5.99 USD, regional pricing varies) that unlocks unlimited cleanups forever, <strong>Best Frame</strong> Live Photo rescue, <strong>Best Faces</strong> group photo merge, photo quality scores, and custom quality &amp; grouping thresholds on both iPhone and iPad, with <strong>Apple Family Sharing</strong> included.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How do I restore ShotPick Pro on a new device or redeem an offer code?</summary>
-            <p>To restore a previous purchase, open <strong>Settings &rarr; Restore Purchases</strong> while signed in with the same Apple Account (or a Family Sharing member account). If you have an App Store offer code, redeem it via its direct Apple redemption link or in the <strong>App Store app &rarr; Profile &rarr; Redeem Gift Card or Code</strong>, then open ShotPick (tap <strong>Restore Purchases</strong> if Pro doesn&rsquo;t appear immediately).</p>
+            <summary data-i18n="support.faq8.q">How do I restore ShotPick Pro on a new device or redeem an offer code?</summary>
+            <p data-i18n-html="support.faq8.a">To restore a previous purchase, open <strong>Settings &rarr; Restore Purchases</strong> while signed in with the same Apple Account (or a Family Sharing member account). If you have an App Store offer code, redeem it via its direct Apple redemption link or in the <strong>App Store app &rarr; Profile &rarr; Redeem Gift Card or Code</strong>, then open ShotPick (tap <strong>Restore Purchases</strong> if Pro doesn&rsquo;t appear immediately).</p>
           </details>
 
           <details class="faq-item">
-            <summary>What devices and iOS versions are supported?</summary>
-            <p>ShotPick requires <strong>iOS 18.0 or later</strong> on iPhone, or <strong>iPadOS 18.0 or later</strong> on iPad.</p>
+            <summary data-i18n="support.faq9.q">What devices and iOS versions are supported?</summary>
+            <p data-i18n-html="support.faq9.a">ShotPick requires <strong>iOS 18.0 or later</strong> on iPhone, or <strong>iPadOS 18.0 or later</strong> on iPad.</p>
           </details>
         </div>
       </div>
@@ -98,15 +98,17 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>&copy; 2027 ShotPick. All rights reserved.</div>
+      <div data-i18n="footer.copy">&copy; 2027 ShotPick. All rights reserved.</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support &amp; FAQ</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
-        <a href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Support">Contact</a>
+        <a href="index.html" data-i18n="footer.home">Home</a>
+        <a href="support.html" data-i18n="footer.support">Support &amp; FAQ</a>
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="footer.terms">Terms of Use (EULA)</a>
+        <a href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Support" data-i18n="footer.contact">Contact</a>
       </div>
     </div>
   </footer>
+  <script src="i18n.js"></script>
+  <script src="../js/app-i18n.js"></script>
 </body>
 </html>

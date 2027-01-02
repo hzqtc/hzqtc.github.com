@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="../css/app-marketing.css">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="privacy">
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
@@ -19,11 +19,11 @@
         <span>ShotPick</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a class="nav-hide-mobile" href="index.html#features">Features</a>
-        <a class="nav-hide-mobile" href="index.html#pricing">Pricing</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a class="nav-hide-mobile" href="index.html#features" data-i18n="nav.features">Features</a>
+        <a class="nav-hide-mobile" href="index.html#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+        <a href="privacy.html" aria-current="page" data-i18n="nav.privacy">Privacy</a>
       </nav>
     </div>
   </header>
@@ -31,8 +31,8 @@
   <main>
     <section class="page-hero">
       <div class="container-narrow">
-        <h1>Privacy Policy</h1>
-        <p>Last updated: December 22, 2026</p>
+        <h1 data-i18n="privacy.title">Privacy Policy</h1>
+        <p data-i18n="privacy.updated">Last updated: December 22, 2026</p>
       </div>
     </section>
 
@@ -40,43 +40,43 @@
       <div class="container-narrow">
         <article class="doc-card">
           <div class="summary-callout">
-            <strong>The short version</strong>
-            <p>ShotPick does not collect, transmit, store on external servers, or sell any of your personal data or photos. All photo analysis runs 100% on your device.</p>
+            <strong data-i18n="privacy.shortVersion">The short version</strong>
+            <p data-i18n="privacy.summary">ShotPick does not collect, transmit, store on external servers, or sell any of your personal data or photos. All photo analysis runs 100% on your device.</p>
           </div>
 
-          <h2>1. Photo Library Access &amp; On-Device Processing</h2>
-          <p>ShotPick requests access to your Apple Photos library solely to find similar photos, evaluate visual quality (sharpness, composition, exposure, eye openness, and smiles), and perform actions you explicitly initiate (such as deleting unselected shots, favoriting photos, or adding them to albums).</p>
+          <h2 data-i18n="privacy.s1.h">1. Photo Library Access &amp; On-Device Processing</h2>
+          <p data-i18n="privacy.s1.p">ShotPick requests access to your Apple Photos library solely to find similar photos, evaluate visual quality (sharpness, composition, exposure, eye openness, and smiles), and perform actions you explicitly initiate (such as deleting unselected shots, favoriting photos, or adding them to albums).</p>
           <ul>
-            <li>All image analysis runs locally on your iPhone or iPad using Apple&rsquo;s on-device Vision and PhotoKit frameworks.</li>
-            <li>Your photos, face crops, metadata, and locations are never uploaded to our servers or any third-party service.</li>
-            <li>If your library uses iCloud Photos with Optimize Storage enabled, Apple&rsquo;s PhotoKit may download images from your own iCloud account directly to your device when needed (for example, when you tap <strong>iCloud HD</strong>). We never have access to your iCloud data.</li>
+            <li data-i18n="privacy.s1.li1">All image analysis runs locally on your iPhone or iPad using Apple&rsquo;s on-device Vision and PhotoKit frameworks.</li>
+            <li data-i18n="privacy.s1.li2">Your photos, face crops, metadata, and locations are never uploaded to our servers or any third-party service.</li>
+            <li data-i18n-html="privacy.s1.li3">If your library uses iCloud Photos with Optimize Storage enabled, Apple&rsquo;s PhotoKit may download images from your own iCloud account directly to your device when needed (for example, when you tap <strong>iCloud HD</strong>). We never have access to your iCloud data.</li>
           </ul>
 
-          <h2>2. Data Stored Locally on Your Device</h2>
-          <p>To keep ShotPick fast and remember your preferences across launches, the app stores only local operational data on your device:</p>
+          <h2 data-i18n="privacy.s2.h">2. Data Stored Locally on Your Device</h2>
+          <p data-i18n="privacy.s2.p">To keep ShotPick fast and remember your preferences across launches, the app stores only local operational data on your device:</p>
           <ul>
-            <li><strong>Analysis Cache:</strong> A local SQLite database of numerical quality scores and photo identifiers so ShotPick does not need to rescan your library every time you open it. You can clear this cache anytime via <em>Settings &rarr; Rescan All Photos</em> or by deleting the app.</li>
-            <li><strong>App Preferences:</strong> Settings such as theme, language, grouping preset, blink sensitivity, keep rules, and reviewed state stored in iOS <code>UserDefaults</code>.</li>
-            <li><strong>Free Cleanup Counter:</strong> Stored locally in the iOS Keychain (device-only) solely to keep track of the 5 free starter cleanups without requiring an account or server.</li>
+            <li data-i18n-html="privacy.s2.li1"><strong>Analysis Cache:</strong> A local SQLite database of numerical quality scores and photo identifiers so ShotPick does not need to rescan your library every time you open it. You can clear this cache anytime via <em>Settings &rarr; Rescan All Photos</em> or by deleting the app.</li>
+            <li data-i18n-html="privacy.s2.li2"><strong>App Preferences:</strong> Settings such as theme, language, grouping preset, blink sensitivity, keep rules, and reviewed state stored in iOS <code>UserDefaults</code>.</li>
+            <li data-i18n-html="privacy.s2.li3"><strong>Free Cleanup Counter:</strong> Stored locally in the iOS Keychain (device-only) solely to keep track of the 5 free starter cleanups without requiring an account or server.</li>
           </ul>
 
-          <h2>3. Zero Analytics, Tracking, or Third-Party SDKs</h2>
-          <p>ShotPick contains no advertising networks, no third-party analytics or crash-reporting SDKs, and no cross-app tracking. We do not collect device identifiers, usage telemetry, or location history.</p>
+          <h2 data-i18n="privacy.s3.h">3. Zero Analytics, Tracking, or Third-Party SDKs</h2>
+          <p data-i18n="privacy.s3.p">ShotPick contains no advertising networks, no third-party analytics or crash-reporting SDKs, and no cross-app tracking. We do not collect device identifiers, usage telemetry, or location history.</p>
 
-          <h2>4. In-App Purchases</h2>
-          <p>The optional one-time <strong>ShotPick Pro</strong> unlock is processed exclusively by Apple via StoreKit and the App Store. We do not receive your payment details, billing address, or Apple Account information.</p>
+          <h2 data-i18n="privacy.s4.h">4. In-App Purchases</h2>
+          <p data-i18n-html="privacy.s4.p">The optional one-time <strong>ShotPick Pro</strong> unlock is processed exclusively by Apple via StoreKit and the App Store. We do not receive your payment details, billing address, or Apple Account information.</p>
 
-          <h2>5. Support Communications</h2>
-          <p>If you choose to contact us by email at <a href="mailto:glanceiossupport@gmail.com">glanceiossupport@gmail.com</a>, we will only use your email address and message content to respond to your support request and will not share it with third parties.</p>
+          <h2 data-i18n="privacy.s5.h">5. Support Communications</h2>
+          <p data-i18n-html="privacy.s5.p">If you choose to contact us by email at <a href="mailto:glanceiossupport@gmail.com">glanceiossupport@gmail.com</a>, we will only use your email address and message content to respond to your support request and will not share it with third parties.</p>
 
-          <h2>6. Children&rsquo;s Privacy</h2>
-          <p>Because ShotPick operates entirely on-device and collects no personal data, it does not knowingly collect personal information from children or anyone else.</p>
+          <h2 data-i18n="privacy.s6.h">6. Children&rsquo;s Privacy</h2>
+          <p data-i18n="privacy.s6.p">Because ShotPick operates entirely on-device and collects no personal data, it does not knowingly collect personal information from children or anyone else.</p>
 
-          <h2>7. Changes to This Policy</h2>
-          <p>If we update this Privacy Policy in the future, we will post the revised version on this page and update the &ldquo;Last updated&rdquo; date above.</p>
+          <h2 data-i18n="privacy.s7.h">7. Changes to This Policy</h2>
+          <p data-i18n="privacy.s7.p">If we update this Privacy Policy in the future, we will post the revised version on this page and update the &ldquo;Last updated&rdquo; date above.</p>
 
-          <h2>8. Contact</h2>
-          <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Privacy">glanceiossupport@gmail.com</a>.</p>
+          <h2 data-i18n="privacy.s8.h">8. Contact</h2>
+          <p data-i18n-html="privacy.s8.p">If you have any questions about this Privacy Policy, please contact us at <a href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Privacy">glanceiossupport@gmail.com</a>.</p>
         </article>
       </div>
     </section>
@@ -84,15 +84,17 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>&copy; 2027 ShotPick. All rights reserved.</div>
+      <div data-i18n="footer.copy">&copy; 2027 ShotPick. All rights reserved.</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support &amp; FAQ</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
-        <a href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Support">Contact</a>
+        <a href="index.html" data-i18n="footer.home">Home</a>
+        <a href="support.html" data-i18n="footer.support">Support &amp; FAQ</a>
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="footer.terms">Terms of Use (EULA)</a>
+        <a href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Support" data-i18n="footer.contact">Contact</a>
       </div>
     </div>
   </footer>
+  <script src="i18n.js"></script>
+  <script src="../js/app-i18n.js"></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="../css/app-marketing.css">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="support">
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
@@ -18,11 +18,11 @@
         <span>Wayprint</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a class="nav-hide-mobile" href="index.html#features">Features</a>
-        <a class="nav-hide-mobile" href="index.html#pricing">Pricing</a>
-        <a href="support.html" aria-current="page">Support</a>
-        <a href="privacy.html">Privacy</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a class="nav-hide-mobile" href="index.html#features" data-i18n="nav.features">Features</a>
+        <a class="nav-hide-mobile" href="index.html#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="support.html" aria-current="page" data-i18n="nav.support">Support</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
       </nav>
     </div>
   </header>
@@ -30,8 +30,8 @@
   <main>
     <section class="page-hero">
       <div class="container-narrow">
-        <h1>Support &amp; FAQ</h1>
-        <p>Everything you need to know about using Wayprint on iPhone and iPad.</p>
+        <h1 data-i18n="support.title">Support &amp; FAQ</h1>
+        <p data-i18n="support.subtitle">Everything you need to know about using Wayprint on iPhone and iPad.</p>
       </div>
     </section>
 
@@ -39,61 +39,61 @@
       <div class="container-narrow">
         <div class="support-contact-box">
           <div>
-            <h2>Need help or have feedback?</h2>
-            <p>Send us an email and we&rsquo;ll get back to you as soon as possible.</p>
+            <h2 data-i18n="support.contactTitle">Need help or have feedback?</h2>
+            <p data-i18n="support.contactDesc">Send us an email and we&rsquo;ll get back to you as soon as possible.</p>
           </div>
-          <a class="btn-light" href="mailto:glanceiossupport@gmail.com?subject=Wayprint%20Support">Email Support</a>
+          <a class="btn-light" href="mailto:glanceiossupport@gmail.com?subject=Wayprint%20Support" data-i18n="support.emailBtn">Email Support</a>
         </div>
 
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary>How does Wayprint map my trips without draining my battery?</summary>
-            <p>Wayprint never runs continuous background GPS tracking. Instead, it reads the capture dates and GPS coordinates already saved inside your Apple Photos library &mdash; 100% on-device &mdash; and groups nearby photos into stops and trips automatically. Whenever you take or import new geotagged photos, Wayprint refreshes automatically.</p>
+            <summary data-i18n="support.q1">How does Wayprint map my trips without draining my battery?</summary>
+            <p data-i18n="support.a1">Wayprint never runs continuous background GPS tracking. Instead, it reads the capture dates and GPS coordinates already saved inside your Apple Photos library &mdash; 100% on-device &mdash; and groups nearby photos into stops and trips automatically. Whenever you take or import new geotagged photos, Wayprint refreshes automatically.</p>
           </details>
 
           <details class="faq-item">
-            <summary>Are my photos, videos, or travel history ever uploaded to a server?</summary>
-            <p>No. Wayprint has no accounts, no cloud backend, and no third-party analytics or advertising SDKs. Your photos, thumbnails, share cards, and exported recap videos stay private on your iPhone or iPad. City and country names are resolved offline using a bundled <a href="https://www.geonames.org">GeoNames</a> database (CC BY 4.0).</p>
+            <summary data-i18n="support.q2">Are my photos, videos, or travel history ever uploaded to a server?</summary>
+            <p data-i18n-html="support.a2">No. Wayprint has no accounts, no cloud backend, and no third-party analytics or advertising SDKs. Your photos, thumbnails, share cards, and exported recap videos stay private on your iPhone or iPad. City and country names are resolved offline using a bundled <a href="https://www.geonames.org">GeoNames</a> database (CC BY 4.0).</p>
           </details>
 
           <details class="faq-item">
-            <summary>What is included for free vs. Wayprint Pro?</summary>
-            <p>Wayprint is <strong>free to download</strong> and includes your full 3D travel globe, 5 map layers, chronological timeline, Trips Only mode, all travel stats, Country &amp; Continent Passport preview, Classic share cards, Home Screen widgets, and 7 languages. <strong>Wayprint Pro ($5.99 one-time, no subscriptions)</strong> unlocks the Video Recap Studio (720p/1080p/4K), saving &amp; sharing Country Passport pages, the 3D globe Photo Density Heatmap, and all Pro Share Card themes, fonts, and HD export &mdash; with Apple Family Sharing included.</p>
+            <summary data-i18n="support.q3">What is included for free vs. Wayprint Pro?</summary>
+            <p data-i18n-html="support.a3">Wayprint is <strong>free to download</strong> and includes your full 3D travel globe, 5 map layers, chronological timeline, Trips Only mode, all travel stats, Country &amp; Continent Passport preview, Classic share cards, Home Screen widgets, and 7 languages. <strong>Wayprint Pro ($5.99 one-time, no subscriptions)</strong> unlocks the Video Recap Studio (720p/1080p/4K), saving &amp; sharing Country Passport pages, the 3D globe Photo Density Heatmap, and all Pro Share Card themes, fonts, and HD export &mdash; with Apple Family Sharing included.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How does Video Recap Studio work?</summary>
-            <p>Tap the film icon on any trip card, Year-in-Review, country, or city to open <strong>Video Recap Studio</strong>. Wayprint composes an opening visited-pins travel map, animated stop-to-stop route hops, smart-cropped photos, Live Photos, video clips, and a closing photo collage &mdash; rendered 100% on-device in 9:16, 1:1, or 16:9 at up to 4K resolution. On Apple Intelligence devices, Wayprint also suggests a custom title on-device.</p>
+            <summary data-i18n="support.q4">How does Video Recap Studio work?</summary>
+            <p data-i18n-html="support.a4">Tap the film icon on any trip card, Year-in-Review, country, or city to open <strong>Video Recap Studio</strong>. Wayprint composes an opening visited-pins travel map, animated stop-to-stop route hops, smart-cropped photos, Live Photos, video clips, and a closing photo collage &mdash; rendered 100% on-device in 9:16, 1:1, or 16:9 at up to 4K resolution. On Apple Intelligence devices, Wayprint also suggests a custom title on-device.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How do I rename, merge, or split a trip?</summary>
-            <p>In the <strong>Timeline</strong> tab, tap the <strong>&hellip;</strong> menu on any trip card to rename it, merge it with an adjacent trip, or split it at any stop. You can also hide individual stops from any trip card and restore them anytime.</p>
+            <summary data-i18n="support.q5">How do I rename, merge, or split a trip?</summary>
+            <p data-i18n-html="support.a5">In the <strong>Timeline</strong> tab, tap the <strong>&hellip;</strong> menu on any trip card to rename it, merge it with an adjacent trip, or split it at any stop. You can also hide individual stops from any trip card and restore them anytime.</p>
           </details>
 
           <details class="faq-item">
-            <summary>Why are some of my photos missing from the map or timeline?</summary>
-            <p>Wayprint only maps photos that include GPS location metadata. Screenshots, saved images from messaging apps, or photos taken when Camera Location Services were turned off do not contain coordinates. If you granted <strong>Limited Access</strong> to Photos, you can add more photos anytime via <strong>Settings &rarr; Photo Library &rarr; Manage Selected Photos</strong>.</p>
+            <summary data-i18n="support.q6">Why are some of my photos missing from the map or timeline?</summary>
+            <p data-i18n-html="support.a6">Wayprint only maps photos that include GPS location metadata. Screenshots, saved images from messaging apps, or photos taken when Camera Location Services were turned off do not contain coordinates. If you granted <strong>Limited Access</strong> to Photos, you can add more photos anytime via <strong>Settings &rarr; Photo Library &rarr; Manage Selected Photos</strong>.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How do I set my Home Base or hide everyday local photos?</summary>
-            <p>Wayprint automatically estimates your Home Base from your most frequently photographed city, or you can pick any city manually in <strong>Settings &rarr; General &rarr; Home Base</strong> (or directly inside the <strong>Furthest From Home</strong> stats card). In the <strong>Timeline</strong> tab, tap <strong>Trips Only</strong> in the top-right bar to hide home-city stops.</p>
+            <summary data-i18n="support.q7">How do I set my Home Base or hide everyday local photos?</summary>
+            <p data-i18n-html="support.a7">Wayprint automatically estimates your Home Base from your most frequently photographed city, or you can pick any city manually in <strong>Settings &rarr; General &rarr; Home Base</strong> (or directly inside the <strong>Furthest From Home</strong> stats card). In the <strong>Timeline</strong> tab, tap <strong>Trips Only</strong> in the top-right bar to hide home-city stops.</p>
           </details>
 
           <details class="faq-item">
-            <summary>How do I change the language, distance units, or appearance?</summary>
-            <p>Open <strong>Settings &rarr; General</strong> to switch between <strong>Auto, Light, or Dark</strong> appearance, toggle between <strong>km</strong> and <strong>mi</strong>, or choose any of 7 supported app and place-name languages (English, Spanish, French, German, Japanese, Simplified Chinese, and Traditional Chinese) independently of your iOS system language.</p>
+            <summary data-i18n="support.q8">How do I change the language, distance units, or appearance?</summary>
+            <p data-i18n-html="support.a8">Open <strong>Settings &rarr; General</strong> to switch between <strong>Auto, Light, or Dark</strong> appearance, toggle between <strong>km</strong> and <strong>mi</strong>, or choose any of 7 supported app and place-name languages (English, Spanish, French, German, Japanese, Simplified Chinese, and Traditional Chinese) independently of your iOS system language.</p>
           </details>
 
           <details class="faq-item">
-            <summary>Can I explore Wayprint before granting access to my photo library?</summary>
-            <p>Yes. On the welcome screen, tap <strong>Explore Sample Globe</strong> to browse built-in multi-year sample trips across the 3D globe, timeline, passport, and stats views. You can grant photo access anytime later from <strong>Settings &rarr; Photo Library</strong>.</p>
+            <summary data-i18n="support.q9">Can I explore Wayprint before granting access to my photo library?</summary>
+            <p data-i18n-html="support.a9">Yes. On the welcome screen, tap <strong>Explore Sample Globe</strong> to browse built-in multi-year sample trips across the 3D globe, timeline, passport, and stats views. You can grant photo access anytime later from <strong>Settings &rarr; Photo Library</strong>.</p>
           </details>
 
           <details class="faq-item">
-            <summary>What devices and iOS versions are supported?</summary>
-            <p>Wayprint requires <strong>iOS 18.0 or later</strong> on iPhone, or <strong>iPadOS 18.0 or later</strong> on iPad.</p>
+            <summary data-i18n="support.q10">What devices and iOS versions are supported?</summary>
+            <p data-i18n-html="support.a10">Wayprint requires <strong>iOS 18.0 or later</strong> on iPhone, or <strong>iPadOS 18.0 or later</strong> on iPad.</p>
           </details>
         </div>
       </div>
@@ -102,15 +102,17 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>&copy; 2027 Wayprint. Place data &copy; <a href="https://www.geonames.org">GeoNames</a> (CC BY 4.0).</div>
+      <div data-i18n-html="footer.copyright">&copy; 2027 Wayprint. Place data &copy; <a href="https://www.geonames.org">GeoNames</a> (CC BY 4.0).</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support &amp; FAQ</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
-        <a href="mailto:glanceiossupport@gmail.com?subject=Wayprint%20Support">Contact</a>
+        <a href="index.html" data-i18n="footer.home">Home</a>
+        <a href="support.html" data-i18n="footer.support">Support &amp; FAQ</a>
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="footer.terms">Terms of Use (EULA)</a>
+        <a href="mailto:glanceiossupport@gmail.com?subject=Wayprint%20Support" data-i18n="footer.contact">Contact</a>
       </div>
     </div>
   </footer>
+  <script src="i18n.js"></script>
+  <script src="../js/app-i18n.js"></script>
 </body>
 </html>

@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="../css/app-marketing.css">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="index">
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
@@ -24,13 +24,13 @@
         <span>ShotPick</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a class="nav-hide-mobile" href="#screenshots">Tour</a>
-        <a class="nav-hide-mobile" href="#rescue">Photo Rescue</a>
-        <a href="#features">Features</a>
-        <a class="nav-hide-mobile" href="#pricing">Pricing</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-        <a class="nav-cta" href="https://apps.apple.com/us/app/shotpick-best-photo-cleaner/id6847978363">Download</a>
+        <a class="nav-hide-mobile" href="#screenshots" data-i18n="nav.tour">Tour</a>
+        <a class="nav-hide-mobile" href="#rescue" data-i18n="nav.rescue">Photo Rescue</a>
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a class="nav-hide-mobile" href="#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a class="nav-cta" href="https://apps.apple.com/us/app/shotpick-best-photo-cleaner/id6847978363" data-i18n="nav.download">Download</a>
       </nav>
     </div>
   </header>
@@ -42,30 +42,30 @@
         <div class="hero-app-lockup">
           <img class="hero-icon" src="assets/app-icon.png" alt="ShotPick app icon" width="84" height="84">
         </div>
-        <div class="hero-badge">100% Offline &middot; No Subscriptions &middot; iPhone &amp; iPad</div>
-        <h1>Keep your best photo.<br><span class="hero-highlight">Clear the rest in seconds.</span></h1>
-        <p class="hero-subtitle">
+        <div class="hero-badge" data-i18n="hero.badge">100% Offline &middot; No Subscriptions &middot; iPhone &amp; iPad</div>
+        <h1 data-i18n-html="hero.title">Keep your best photo.<br><span class="hero-highlight">Clear the rest in seconds.</span></h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
           Took 10 photos of the same moment just to get one great shot? ShotPick groups near-duplicate bursts on-device,
           highlights the sharpest frame with open eyes and the best smile, and cleans up the rest &mdash; without ever
           uploading a single pixel.
         </p>
         <div class="hero-actions">
-          <a class="btn-appstore" href="https://apps.apple.com/us/app/shotpick-best-photo-cleaner/id6847978363" aria-label="Download ShotPick on the App Store">
+          <a class="btn-appstore" href="https://apps.apple.com/us/app/shotpick-best-photo-cleaner/id6847978363" aria-label="Download ShotPick on the App Store" data-i18n-aria="hero.downloadAria">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3"/>
             </svg>
             <span class="btn-appstore-text">
-              <span class="btn-appstore-small">Download on the</span>
-              <span class="btn-appstore-large">App Store</span>
+              <span class="btn-appstore-small" data-i18n="appstore.small">Download on the</span>
+              <span class="btn-appstore-large" data-i18n="appstore.large">App Store</span>
             </span>
           </a>
-          <a class="btn-secondary" href="#screenshots">Explore ShotPick &darr;</a>
+          <a class="btn-secondary" href="#screenshots" data-i18n="hero.explore">Explore ShotPick &darr;</a>
         </div>
         <div class="trust-strip">
-          <span class="trust-item"><span class="trust-dot"></span> Works in Airplane Mode</span>
-          <span class="trust-item"><span class="trust-dot"></span> Zero Cloud Uploads</span>
-          <span class="trust-item"><span class="trust-dot"></span> One-Time Pro Unlock</span>
-          <span class="trust-item"><span class="trust-dot"></span> Family Sharing Included</span>
+          <span class="trust-item"><span class="trust-dot"></span> <span data-i18n="hero.trust1">Works in Airplane Mode</span></span>
+          <span class="trust-item"><span class="trust-dot"></span> <span data-i18n="hero.trust2">Zero Cloud Uploads</span></span>
+          <span class="trust-item"><span class="trust-dot"></span> <span data-i18n="hero.trust3">One-Time Pro Unlock</span></span>
+          <span class="trust-item"><span class="trust-dot"></span> <span data-i18n="hero.trust4">Family Sharing Included</span></span>
         </div>
       </div>
     </section>
@@ -74,18 +74,18 @@
     <section id="screenshots" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-eyebrow">Visual Tour</div>
-          <h2>Designed to make choosing effortless</h2>
-          <p>Every screen is built around fast, confident photo decisions &mdash; with clear visual proof of why a shot won.</p>
+          <div class="section-eyebrow" data-i18n="tour.eyebrow">Visual Tour</div>
+          <h2 data-i18n="tour.title">Designed to make choosing effortless</h2>
+          <p data-i18n="tour.subtitle">Every screen is built around fast, confident photo decisions &mdash; with clear visual proof of why a shot won.</p>
         </div>
 
         <div class="showcase-grid">
           <!-- Card 1: Best Shot Cluster -->
           <article class="framed-card framed-card--indigo">
             <div class="framed-copy">
-              <span class="framed-pill">Smart Best-Shot AI</span>
-              <h3>Spots your sharpest smile &amp; distinct poses</h3>
-              <p>Instant badges for Best Shot, Best in Pose, Best in Angle, All Eyes Open, and Blink warnings &mdash; plus auto-cropped face previews and optional quality scores.</p>
+              <span class="framed-pill" data-i18n="tour.c1.pill">Smart Best-Shot AI</span>
+              <h3 data-i18n="tour.c1.title">Spots your sharpest smile &amp; distinct poses</h3>
+              <p data-i18n="tour.c1.desc">Instant badges for Best Shot, Best in Pose, Best in Angle, All Eyes Open, and Blink warnings &mdash; plus auto-cropped face previews and optional quality scores.</p>
             </div>
             <div class="device-frame device-frame--iphone">
               <img src="assets/iphone-cluster.jpg" alt="ShotPick moment grid showing Best Faces, All Eyes Open, Eyes Closed, and Everyone Smiling badges with face crops and unified action bar" loading="eager">
@@ -95,9 +95,9 @@
           <!-- Card 2: Synced Side-by-Side Compare -->
           <article class="framed-card framed-card--sunset">
             <div class="framed-copy">
-              <span class="framed-pill">Synced Side-by-Side</span>
-              <h3>Pinch to zoom two shots in lockstep</h3>
-              <p>Compare fine focus and expressions side by side, or tap any face pill to zoom straight into eyes and smiles simultaneously.</p>
+              <span class="framed-pill" data-i18n="tour.c2.pill">Synced Side-by-Side</span>
+              <h3 data-i18n="tour.c2.title">Pinch to zoom two shots in lockstep</h3>
+              <p data-i18n="tour.c2.desc">Compare fine focus and expressions side by side, or tap any face pill to zoom straight into eyes and smiles simultaneously.</p>
             </div>
             <div class="device-frame device-frame--iphone">
               <img src="assets/iphone-compare.jpg" alt="ShotPick side-by-side synchronized compare view showing open eyes versus closed eyes and Zoom Face button" loading="lazy">
@@ -107,9 +107,9 @@
           <!-- Card 3: Photo Quality Breakdown -->
           <article class="framed-card framed-card--ocean">
             <div class="framed-copy">
-              <span class="framed-pill">On-Device Quality Scores</span>
-              <h3>Eye openness, smile &amp; sharpness at a glance</h3>
-              <p>Inspect full-resolution photos with sharpness, aesthetic, exposure, and per-face expression scores, toggle before &amp; after on rescued shots, then keep, favorite, file, or share.</p>
+              <span class="framed-pill" data-i18n="tour.c3.pill">On-Device Quality Scores</span>
+              <h3 data-i18n="tour.c3.title">Eye openness, smile &amp; sharpness at a glance</h3>
+              <p data-i18n="tour.c3.desc">Inspect full-resolution photos with sharpness, aesthetic, exposure, and per-face expression scores, toggle before &amp; after on rescued shots, then keep, favorite, file, or share.</p>
             </div>
             <div class="device-frame device-frame--iphone">
               <img src="assets/iphone-photo.jpg" alt="ShotPick full-screen photo inspector with Best Faces and Original top-bar toggle, Sharp 92%, Aesthetic 90%, Exposure 91%, and per-face eye and smile scores" loading="lazy">
@@ -119,9 +119,9 @@
           <!-- Card 4: Moments Timeline -->
           <article class="framed-card framed-card--slate">
             <div class="framed-copy">
-              <span class="framed-pill">Beyond Exact Duplicates</span>
-              <h3>Burst retakes grouped by moment</h3>
-              <p>Apple Photos only catches identical files. ShotPick clusters similar poses, angles, and bursts with shot counts, camera info, and reclaimed space.</p>
+              <span class="framed-pill" data-i18n="tour.c4.pill">Beyond Exact Duplicates</span>
+              <h3 data-i18n="tour.c4.title">Burst retakes grouped by moment</h3>
+              <p data-i18n="tour.c4.desc">Apple Photos only catches identical files. ShotPick clusters similar poses, angles, and bursts with shot counts, camera info, and reclaimed space.</p>
             </div>
             <div class="device-frame device-frame--iphone">
               <img src="assets/iphone-moments.jpg" alt="ShotPick moments list showing Pending and Reviewed tabs with date, camera name, shot count, and file size" loading="lazy">
@@ -135,9 +135,9 @@
     <section id="rescue" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-eyebrow">On-Device Photo Rescue</div>
-          <h2>Rescue imperfect moments &mdash; 100% on-device</h2>
-          <p>When no single shot in a burst is a clear winner, ShotPick can pull a sharper frame from your Live Photos or merge open eyes across a group burst &mdash; privately on your device.</p>
+          <div class="section-eyebrow" data-i18n="rescue.eyebrow">On-Device Photo Rescue</div>
+          <h2 data-i18n="rescue.title">Rescue imperfect moments &mdash; 100% on-device</h2>
+          <p data-i18n="rescue.subtitle">When no single shot in a burst is a clear winner, ShotPick can pull a sharper frame from your Live Photos or merge open eyes across a group burst &mdash; privately on your device.</p>
         </div>
 
         <div class="rescue-grid">
@@ -145,23 +145,23 @@
           <article class="rescue-card">
             <div class="rescue-card-head">
               <div class="rescue-title-row">
-                <h3>Best Frame</h3>
-                <span class="rescue-badge rescue-badge--purple">Live Photo Rescue</span>
+                <h3 data-i18n="rescue.bf.title">Best Frame</h3>
+                <span class="rescue-badge rescue-badge--purple" data-i18n="rescue.bf.badge">Live Photo Rescue</span>
                 <span class="pro-pill">Pro</span>
               </div>
-              <p>Scans the hidden video track inside your Live Photos to surface a sharper, open-eyed frame right at the front of the moment.</p>
+              <p data-i18n="rescue.bf.desc">Scans the hidden video track inside your Live Photos to surface a sharper, open-eyed frame right at the front of the moment.</p>
             </div>
 
-            <div class="rescue-stage" aria-label="Best Frame before and after example">
+            <div class="rescue-stage" aria-label="Best Frame before and after example" data-i18n-aria="rescue.bf.stageAria">
               <div class="rescue-shot">
                 <div class="rescue-shot-media">
                   <img src="assets/best-frame-before.jpg" alt="Original Live Photo still with eyes closed" loading="lazy">
                   <span class="rescue-check rescue-check--empty" aria-hidden="true"></span>
                 </div>
                 <div class="rescue-shot-meta">
-                  <span class="rescue-badge rescue-badge--red">Eyes Closed</span>
+                  <span class="rescue-badge rescue-badge--red" data-i18n="rescue.badge.eyesClosed">Eyes Closed</span>
                   <div class="rescue-score-line">
-                    <span>Score: 54</span>
+                    <span data-i18n="rescue.bf.scoreBefore">Score: 54</span>
                     <span>4.0 MB</span>
                   </div>
                 </div>
@@ -169,7 +169,7 @@
 
               <div class="rescue-arrow" aria-hidden="true">
                 &rarr;
-                <span>Live Clip</span>
+                <span data-i18n="rescue.bf.arrow">Live Clip</span>
               </div>
 
               <div class="rescue-shot rescue-shot--winner">
@@ -178,30 +178,30 @@
                   <span class="rescue-check" aria-hidden="true">&#10003;</span>
                 </div>
                 <div class="rescue-shot-meta">
-                  <span class="rescue-badge rescue-badge--purple">Best Frame</span>
+                  <span class="rescue-badge rescue-badge--purple" data-i18n="rescue.bf.title">Best Frame</span>
                   <div class="rescue-score-line">
-                    <span>Score: 93</span>
+                    <span data-i18n="rescue.bf.scoreAfter">Score: 93</span>
                     <span>4.2 MB</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            <p class="rescue-footnote">Only appears when no existing photo is a clear winner and the rescued frame scores strictly higher. Saved safely to Apple Photos before cleanup.</p>
+            <p class="rescue-footnote" data-i18n="rescue.bf.footnote">Only appears when no existing photo is a clear winner and the rescued frame scores strictly higher. Saved safely to Apple Photos before cleanup.</p>
           </article>
 
           <!-- Best Faces Example -->
           <article class="rescue-card">
             <div class="rescue-card-head">
               <div class="rescue-title-row">
-                <h3>Best Faces</h3>
-                <span class="rescue-badge rescue-badge--purple">Group Photo Merge</span>
+                <h3 data-i18n="rescue.faces.title">Best Faces</h3>
+                <span class="rescue-badge rescue-badge--purple" data-i18n="rescue.faces.badge">Group Photo Merge</span>
                 <span class="pro-pill">Pro</span>
               </div>
-              <p>When someone blinks in every shot of a group burst, ShotPick aligns and blends open-eyed faces from the same burst using Apple Vision &amp; CoreImage.</p>
+              <p data-i18n="rescue.faces.desc">When someone blinks in every shot of a group burst, ShotPick aligns and blends open-eyed faces from the same burst using Apple Vision &amp; CoreImage.</p>
             </div>
 
-            <div class="faces-photo-flow" aria-label="Best Faces group burst merge example">
+            <div class="faces-photo-flow" aria-label="Best Faces group burst merge example" data-i18n-aria="rescue.faces.stageAria">
               <div class="faces-photo-sources">
                 <div class="rescue-shot rescue-shot--compact">
                   <div class="rescue-shot-media rescue-shot-media--landscape">
@@ -209,10 +209,10 @@
                     <span class="rescue-check rescue-check--empty" aria-hidden="true"></span>
                   </div>
                   <div class="rescue-shot-meta">
-                    <span class="rescue-badge rescue-badge--red">Eyes Closed</span>
+                    <span class="rescue-badge rescue-badge--red" data-i18n="rescue.badge.eyesClosed">Eyes Closed</span>
                     <div class="rescue-score-line">
-                      <span>Shot 1</span>
-                      <span>Score: 59</span>
+                      <span data-i18n="rescue.faces.shot1">Shot 1</span>
+                      <span data-i18n="rescue.faces.score1">Score: 59</span>
                     </div>
                   </div>
                 </div>
@@ -223,10 +223,10 @@
                     <span class="rescue-check rescue-check--empty" aria-hidden="true"></span>
                   </div>
                   <div class="rescue-shot-meta">
-                    <span class="rescue-badge rescue-badge--red">Eyes Closed</span>
+                    <span class="rescue-badge rescue-badge--red" data-i18n="rescue.badge.eyesClosed">Eyes Closed</span>
                     <div class="rescue-score-line">
-                      <span>Shot 2</span>
-                      <span>Score: 58</span>
+                      <span data-i18n="rescue.faces.shot2">Shot 2</span>
+                      <span data-i18n="rescue.faces.score2">Score: 58</span>
                     </div>
                   </div>
                 </div>
@@ -234,7 +234,7 @@
 
               <div class="rescue-arrow" aria-hidden="true">
                 &rarr;
-                <span>Merge</span>
+                <span data-i18n="rescue.faces.arrow">Merge</span>
               </div>
 
               <div class="rescue-shot rescue-shot--winner faces-photo-winner">
@@ -244,33 +244,33 @@
                 </div>
                 <div class="rescue-shot-meta">
                   <div class="faces-result-badges">
-                    <span class="rescue-badge rescue-badge--purple">Best Faces</span>
-                    <span class="rescue-badge rescue-badge--blue">All Eyes Open</span>
+                    <span class="rescue-badge rescue-badge--purple" data-i18n="rescue.faces.title">Best Faces</span>
+                    <span class="rescue-badge rescue-badge--blue" data-i18n="rescue.badge.allEyesOpen">All Eyes Open</span>
                   </div>
                   <div class="rescue-score-line">
-                    <span>Score: 91</span>
+                    <span data-i18n="rescue.faces.scoreMerged">Score: 91</span>
                     <span>4.6 MB</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            <p class="rescue-footnote">Strict pose &amp; angle compatibility checks prevent unnatural blends. Free to preview inside any moment; unlock ShotPick Pro to save or share.</p>
+            <p class="rescue-footnote" data-i18n="rescue.faces.footnote">Strict pose &amp; angle compatibility checks prevent unnatural blends. Free to preview inside any moment; unlock ShotPick Pro to save or share.</p>
           </article>
         </div>
 
         <div class="whats-new-strip">
           <div class="whats-new-item">
-            <h4>Prefer Distinct Shots <span class="rescue-badge rescue-badge--blue">Default On</span></h4>
-            <p>Keeps the <strong>Best in Pose</strong> or <strong>Best in Angle</strong> across a burst instead of only picking near-identical clones.</p>
+            <h4 data-i18n-html="rescue.wn1.title">Prefer Distinct Shots <span class="rescue-badge rescue-badge--blue">Default On</span></h4>
+            <p data-i18n-html="rescue.wn1.desc">Keeps the <strong>Best in Pose</strong> or <strong>Best in Angle</strong> across a burst instead of only picking near-identical clones.</p>
           </div>
           <div class="whats-new-item">
-            <h4>Transparent Photo Scores <span class="pro-pill">Pro</span></h4>
-            <p>Optional photo quality scores on every card and Side-by-Side view so standout shots clearly separate from soft ones.</p>
+            <h4 data-i18n-html="rescue.wn2.title">Transparent Photo Scores <span class="pro-pill">Pro</span></h4>
+            <p data-i18n="rescue.wn2.desc">Optional photo quality scores on every card and Side-by-Side view so standout shots clearly separate from soft ones.</p>
           </div>
           <div class="whats-new-item">
-            <h4>Natural Smile Blink Tolerance</h4>
-            <p>Genuine big smiles that naturally squint the eyes aren&rsquo;t penalized as blinks, paired with customizable <strong>Photo Preferences</strong> and sort/filter controls.</p>
+            <h4 data-i18n="rescue.wn3.title">Natural Smile Blink Tolerance</h4>
+            <p data-i18n-html="rescue.wn3.desc">Genuine big smiles that naturally squint the eyes aren&rsquo;t penalized as blinks, paired with customizable <strong>Photo Preferences</strong> and sort/filter controls.</p>
           </div>
         </div>
       </div>
@@ -280,41 +280,41 @@
     <section id="features" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-eyebrow">Why ShotPick</div>
-          <h2>Fast, private, and respectful of your library</h2>
-          <p>Built for people who care about their photo library &mdash; and hate subscription traps.</p>
+          <div class="section-eyebrow" data-i18n="features.eyebrow">Why ShotPick</div>
+          <h2 data-i18n="features.title">Fast, private, and respectful of your library</h2>
+          <p data-i18n="features.subtitle">Built for people who care about their photo library &mdash; and hate subscription traps.</p>
         </div>
 
         <div class="features-grid">
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#9992;&#65039;</div>
-            <h3>100% Private &amp; Offline</h3>
-            <p>Powered by Apple&rsquo;s on-device Vision AI. Works completely in Airplane Mode with zero servers, zero accounts, and zero analytics SDKs.</p>
+            <h3 data-i18n="features.f1.title">100% Private &amp; Offline</h3>
+            <p data-i18n="features.f1.desc">Powered by Apple&rsquo;s on-device Vision AI. Works completely in Airplane Mode with zero servers, zero accounts, and zero analytics SDKs.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#128065;&#65039;</div>
-            <h3>Smart Blink &amp; Smile Ranking</h3>
-            <p>Detects closed eyes without penalizing genuine smiling squints, with tunable blink sensitivity, <strong>Prefer Distinct Shots</strong>, and customizable <strong>Photo Preferences</strong>.</p>
+            <h3 data-i18n="features.f2.title">Smart Blink &amp; Smile Ranking</h3>
+            <p data-i18n-html="features.f2.desc">Detects closed eyes without penalizing genuine smiling squints, with tunable blink sensitivity, <strong>Prefer Distinct Shots</strong>, and customizable <strong>Photo Preferences</strong>.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#10084;&#65039;</div>
-            <h3>Favorites &amp; Edits Protected</h3>
-            <p>Your favorited and edited photos can auto-default to Keep, and deleted shots always move safely to Apple Photos&rsquo; 30-day Recently Deleted album.</p>
+            <h3 data-i18n="features.f3.title">Favorites &amp; Edits Protected</h3>
+            <p data-i18n="features.f3.desc">Your favorited and edited photos can auto-default to Keep, and deleted shots always move safely to Apple Photos&rsquo; 30-day Recently Deleted album.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#128260;</div>
-            <h3>Full Control Over Every Group</h3>
-            <p>Add extra shots from your library, move photos between moments, exclude outliers, and choose whether to auto-advance after finishing a group.</p>
+            <h3 data-i18n="features.f4.title">Full Control Over Every Group</h3>
+            <p data-i18n="features.f4.desc">Add extra shots from your library, move photos between moments, exclude outliers, and choose whether to auto-advance after finishing a group.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#128193;</div>
-            <h3>Organize as You Go</h3>
-            <p>Favorite your best picks, file them straight into Apple Photos albums, or share them right from any moment without switching apps.</p>
+            <h3 data-i18n="features.f5.title">Organize as You Go</h3>
+            <p data-i18n="features.f5.desc">Favorite your best picks, file them straight into Apple Photos albums, or share them right from any moment without switching apps.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#9889;</div>
-            <h3>Instant Incremental Scanning</h3>
-            <p>Analysis results stay cached locally on your device, so reopening ShotPick only scans new shots instead of rescanning your entire library.</p>
+            <h3 data-i18n="features.f6.title">Instant Incremental Scanning</h3>
+            <p data-i18n="features.f6.desc">Analysis results stay cached locally on your device, so reopening ShotPick only scans new shots instead of rescanning your entire library.</p>
           </div>
         </div>
       </div>
@@ -324,35 +324,35 @@
     <section id="pricing" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-eyebrow">Honest Pricing</div>
-          <h2>Pay once. No subscriptions, ever.</h2>
-          <p>Try ShotPick on your real photo library first. Scanning, browsing, and comparing are always free.</p>
+          <div class="section-eyebrow" data-i18n="pricing.eyebrow">Honest Pricing</div>
+          <h2 data-i18n="pricing.title">Pay once. No subscriptions, ever.</h2>
+          <p data-i18n="pricing.subtitle">Try ShotPick on your real photo library first. Scanning, browsing, and comparing are always free.</p>
         </div>
 
         <div class="pricing-grid">
           <div class="price-card">
-            <span class="price-tag">Free Plan</span>
-            <h3>Try on Your Library</h3>
+            <span class="price-tag" data-i18n="pricing.freePlanTag">Free Plan</span>
+            <h3 data-i18n="pricing.free.title">Try on Your Library</h3>
             <div class="price-amount">$0</div>
-            <p class="price-note">No account or card required</p>
+            <p class="price-note" data-i18n="pricing.noCard">No account or card required</p>
             <ul class="price-list">
-              <li><span class="check-icon">&#10003;</span><span>Unlimited offline library scanning &amp; grouping</span></li>
-              <li><span class="check-icon">&#10003;</span><span>Unlimited browsing &amp; side-by-side comparison</span></li>
-              <li><span class="check-icon">&#10003;</span><span>5 free moment cleanups &amp; free Best Frame / Best Faces previews</span></li>
-              <li><span class="check-icon">&#10003;</span><span>Smart blink, smile &amp; sharpness ranking</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.free.li1">Unlimited offline library scanning &amp; grouping</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.free.li2">Unlimited browsing &amp; side-by-side comparison</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.free.li3">5 free moment cleanups &amp; free Best Frame / Best Faces previews</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.free.li4">Smart blink, smile &amp; sharpness ranking</span></li>
             </ul>
           </div>
 
           <div class="price-card price-card--pro">
-            <span class="price-tag">One-Time Unlock</span>
+            <span class="price-tag" data-i18n="pricing.oneTimeTag">One-Time Unlock</span>
             <h3>ShotPick Pro</h3>
             <div class="price-amount">$5.99</div>
-            <p class="price-note">One-time purchase &middot; No recurring fees</p>
+            <p class="price-note" data-i18n="pricing.oneTimeNoRecurring">One-time purchase &middot; No recurring fees</p>
             <ul class="price-list">
-              <li><span class="check-icon">&#10003;</span><span>Unlimited moment cleanups forever</span></li>
-              <li><span class="check-icon">&#10003;</span><span><strong>Best Frame</strong> Live Photo rescue &amp; <strong>Best Faces</strong> group merge</span></li>
-              <li><span class="check-icon">&#10003;</span><span>Photo quality scores &amp; custom quality thresholds</span></li>
-              <li><span class="check-icon">&#10003;</span><span>Apple Family Sharing on iPhone &amp; iPad &middot; 100% offline</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.pro.li1">Unlimited moment cleanups forever</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n-html="pricing.pro.li2"><strong>Best Frame</strong> Live Photo rescue &amp; <strong>Best Faces</strong> group merge</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.pro.li3">Photo quality scores &amp; custom quality thresholds</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.pro.li4">Apple Family Sharing on iPhone &amp; iPad &middot; 100% offline</span></li>
             </ul>
           </div>
         </div>
@@ -363,15 +363,15 @@
     <section class="section">
       <div class="container">
         <div class="cta-banner">
-          <h2>Reclaim gigabytes &mdash; keep every great memory</h2>
-          <p>Download ShotPick for iPhone and iPad and sort your similar shots in minutes, 100% privately on your device.</p>
-          <a class="btn-appstore" href="https://apps.apple.com/us/app/shotpick-best-photo-cleaner/id6847978363" aria-label="Download ShotPick on the App Store">
+          <h2 data-i18n="cta.title">Reclaim gigabytes &mdash; keep every great memory</h2>
+          <p data-i18n="cta.subtitle">Download ShotPick for iPhone and iPad and sort your similar shots in minutes, 100% privately on your device.</p>
+          <a class="btn-appstore" href="https://apps.apple.com/us/app/shotpick-best-photo-cleaner/id6847978363" aria-label="Download ShotPick on the App Store" data-i18n-aria="hero.downloadAria">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3"/>
             </svg>
             <span class="btn-appstore-text">
-              <span class="btn-appstore-small">Download on the</span>
-              <span class="btn-appstore-large">App Store</span>
+              <span class="btn-appstore-small" data-i18n="appstore.small">Download on the</span>
+              <span class="btn-appstore-large" data-i18n="appstore.large">App Store</span>
             </span>
           </a>
         </div>
@@ -381,15 +381,17 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>&copy; 2027 ShotPick. All rights reserved.</div>
+      <div data-i18n="footer.copy">&copy; 2027 ShotPick. All rights reserved.</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support &amp; FAQ</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
-        <a href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Support">Contact</a>
+        <a href="index.html" data-i18n="footer.home">Home</a>
+        <a href="support.html" data-i18n="footer.support">Support &amp; FAQ</a>
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="footer.terms">Terms of Use (EULA)</a>
+        <a href="mailto:glanceiossupport@gmail.com?subject=ShotPick%20Support" data-i18n="footer.contact">Contact</a>
       </div>
     </div>
   </footer>
+  <script src="i18n.js"></script>
+  <script src="../js/app-i18n.js"></script>
 </body>
 </html>

@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="../css/app-marketing.css">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="index">
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
@@ -24,12 +24,12 @@
         <span>Tote</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a class="nav-hide-mobile" href="#screenshots">Tour</a>
-        <a href="#features">Features</a>
-        <a class="nav-hide-mobile" href="#pricing">Pricing</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy</a>
-        <a class="nav-cta" href="https://apps.apple.com/us/app/tote-shared-grocery-list/id6850946669">Download</a>
+        <a class="nav-hide-mobile" href="#screenshots" data-i18n="nav.tour">Tour</a>
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a class="nav-hide-mobile" href="#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="support.html" data-i18n="nav.support">Support</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a class="nav-cta" href="https://apps.apple.com/us/app/tote-shared-grocery-list/id6850946669" data-i18n="nav.download">Download</a>
       </nav>
     </div>
   </header>
@@ -41,29 +41,29 @@
         <div class="hero-app-lockup">
           <img class="hero-icon" src="assets/app-icon.png" alt="Tote app icon" width="84" height="84">
         </div>
-        <div class="hero-badge">Free to Start &middot; Optional One-Time Pro &middot; 7 Languages &middot; iPhone &amp; iPad</div>
-        <h1>Grocery lists that<br><span class="hero-highlight">plan the week ahead.</span></h1>
-        <p class="hero-subtitle">
+        <div class="hero-badge" data-i18n="hero.badge">Free to Start &middot; Optional One-Time Pro &middot; 7 Languages &middot; iPhone &amp; iPad</div>
+        <h1 data-i18n-html="hero.title">Grocery lists that<br><span class="hero-highlight">plan the week ahead.</span></h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
           Tote organizes what you need by calendar week and store aisle, projects recurring staples into upcoming weeks,
           and syncs seamlessly over Apple iCloud &mdash; free for personal lists, with zero accounts, subscriptions, or ads.
         </p>
         <div class="hero-actions">
-          <a class="btn-appstore" href="https://apps.apple.com/us/app/tote-shared-grocery-list/id6850946669" aria-label="Download Tote on the App Store">
+          <a class="btn-appstore" href="https://apps.apple.com/us/app/tote-shared-grocery-list/id6850946669" aria-label="Download Tote on the App Store" data-i18n-aria="cta.appstoreAria">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3"/>
             </svg>
             <span class="btn-appstore-text">
-              <span class="btn-appstore-small">Download on the</span>
-              <span class="btn-appstore-large">App Store</span>
+              <span class="btn-appstore-small" data-i18n="appstore.small">Download on the</span>
+              <span class="btn-appstore-large" data-i18n="appstore.large">App Store</span>
             </span>
           </a>
-          <a class="btn-secondary" href="#screenshots">Explore Tote &darr;</a>
+          <a class="btn-secondary" href="#screenshots" data-i18n="hero.explore">Explore Tote &darr;</a>
         </div>
         <div class="trust-strip">
-          <span class="trust-item"><span class="trust-dot"></span> Free for Personal Lists</span>
-          <span class="trust-item"><span class="trust-dot"></span> Widgets &amp; Siri</span>
-          <span class="trust-item"><span class="trust-dot"></span> Native iCloud Sync</span>
-          <span class="trust-item"><span class="trust-dot"></span> Zero Subscriptions or Ads</span>
+          <span class="trust-item"><span class="trust-dot"></span> <span data-i18n="trust.1">Free for Personal Lists</span></span>
+          <span class="trust-item"><span class="trust-dot"></span> <span data-i18n="trust.2">Widgets &amp; Siri</span></span>
+          <span class="trust-item"><span class="trust-dot"></span> <span data-i18n="trust.3">Native iCloud Sync</span></span>
+          <span class="trust-item"><span class="trust-dot"></span> <span data-i18n="trust.4">Zero Subscriptions or Ads</span></span>
         </div>
       </div>
     </section>
@@ -72,18 +72,18 @@
     <section id="screenshots" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-eyebrow">Visual Tour</div>
-          <h2>Built for calm, effortless grocery runs</h2>
-          <p>Type naturally, walk the store aisle by aisle, and push anything you don&rsquo;t need today into next week with a single swipe.</p>
+          <div class="section-eyebrow" data-i18n="tour.eyebrow">Visual Tour</div>
+          <h2 data-i18n="tour.title">Built for calm, effortless grocery runs</h2>
+          <p data-i18n="tour.subtitle">Type naturally, walk the store aisle by aisle, and push anything you don&rsquo;t need today into next week with a single swipe.</p>
         </div>
 
         <div class="showcase-grid">
           <!-- Card 1: Smart Quick Add & Aisle Grouping -->
           <article class="framed-card framed-card--emerald">
             <div class="framed-copy">
-              <span class="framed-pill">Smart Quick Add</span>
-              <h3>Type naturally, sorted by aisle instantly</h3>
-              <p>Enter &ldquo;2 gal almond milk&rdquo; or &ldquo;2瓶牛奶&rdquo; and Tote extracts the quantity and aisle automatically in 7 languages.</p>
+              <span class="framed-pill" data-i18n="tour.c1.pill">Smart Quick Add</span>
+              <h3 data-i18n="tour.c1.title">Type naturally, sorted by aisle instantly</h3>
+              <p data-i18n="tour.c1.body">Enter &ldquo;2 gal almond milk&rdquo; or &ldquo;2瓶牛奶&rdquo; and Tote extracts the quantity and aisle automatically in 7 languages.</p>
             </div>
             <div class="device-frame device-frame--iphone">
               <img src="assets/iphone-list.jpg" alt="Tote Weekly Groceries list grouped by Produce, Bakery, Dairy & Eggs, and Beverages with live Quick Add preview chip" loading="eager">
@@ -93,9 +93,9 @@
           <!-- Card 2: Weekly Planning & Recurring Projections -->
           <article class="framed-card framed-card--ocean">
             <div class="framed-copy">
-              <span class="framed-pill">5-Week Horizon</span>
-              <h3>See upcoming staples before you run out</h3>
-              <p>Weekly, biweekly, monthly, and custom repeats project into Next Week and beyond &mdash; and overdue items roll forward automatically.</p>
+              <span class="framed-pill" data-i18n="tour.c2.pill">5-Week Horizon</span>
+              <h3 data-i18n="tour.c2.title">See upcoming staples before you run out</h3>
+              <p data-i18n="tour.c2.body">Weekly, biweekly, monthly, and custom repeats project into Next Week and beyond &mdash; and overdue items roll forward automatically.</p>
             </div>
             <div class="device-frame device-frame--iphone">
               <img src="assets/iphone-weeks.jpg" alt="Tote Next Week view showing scheduled items and upcoming projected recurring staples across the weekly chip bar" loading="lazy">
@@ -105,9 +105,9 @@
           <!-- Card 3: Shared & Private Lists -->
           <article class="framed-card framed-card--amber">
             <div class="framed-copy">
-              <span class="framed-pill">Live iCloud Sharing</span>
-              <h3>Collaborate with family or roommates</h3>
-              <p>Keep separate lists for Weekly Groceries, Costco runs, or Farmers Market, with custom icons, colors, and contributor badges.</p>
+              <span class="framed-pill" data-i18n="tour.c3.pill">Live iCloud Sharing</span>
+              <h3 data-i18n="tour.c3.title">Collaborate with family or roommates</h3>
+              <p data-i18n="tour.c3.body">Keep separate lists for Weekly Groceries, Costco runs, or Farmers Market, with custom icons, colors, and contributor badges.</p>
             </div>
             <div class="device-frame device-frame--iphone">
               <img src="assets/iphone-sidebar.jpg" alt="Tote lists sidebar displaying Shared and My Lists sections with custom icons, participant counts, and iCloud sync status" loading="lazy">
@@ -117,9 +117,9 @@
           <!-- Card 4: Dark Mode & Custom Themes -->
           <article class="framed-card framed-card--slate">
             <div class="framed-copy">
-              <span class="framed-pill">Light &amp; Dark Appearance</span>
-              <h3>Crisp readability day or night</h3>
-              <p>Follow your device theme or switch Light, Dark, and app language on the fly from Settings with instant updates.</p>
+              <span class="framed-pill" data-i18n="tour.c4.pill">Light &amp; Dark Appearance</span>
+              <h3 data-i18n="tour.c4.title">Crisp readability day or night</h3>
+              <p data-i18n="tour.c4.body">Follow your device theme or switch Light, Dark, and app language on the fly from Settings with instant updates.</p>
             </div>
             <div class="device-frame device-frame--iphone">
               <img src="assets/iphone-dark.jpg" alt="Tote Weekly Groceries list in Dark Mode showing aisle sections, quantity pills, and collaborator initials" loading="lazy">
@@ -129,9 +129,9 @@
           <!-- Card 5: Native iPad Split View -->
           <article class="framed-card framed-card--ipad">
             <div class="framed-copy">
-              <span class="framed-pill">Native iPhone &amp; iPad</span>
-              <h3>Spacious split-view planning on iPad</h3>
-              <p>Review all your shared and private lists alongside your weekly shopping plan on iPad &mdash; great for meal planning in the kitchen.</p>
+              <span class="framed-pill" data-i18n="tour.c5.pill">Native iPhone &amp; iPad</span>
+              <h3 data-i18n="tour.c5.title">Spacious split-view planning on iPad</h3>
+              <p data-i18n="tour.c5.body">Review all your shared and private lists alongside your weekly shopping plan on iPad &mdash; great for meal planning in the kitchen.</p>
             </div>
             <div class="device-frame device-frame--ipad">
               <img src="assets/ipad-split.jpg" alt="Tote native iPad split view with Shared and My Lists sidebar alongside Weekly Groceries grouped by aisle" loading="lazy">
@@ -145,41 +145,41 @@
     <section id="features" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-eyebrow">Why Tote</div>
-          <h2>Thoughtful details for everyday shopping</h2>
-          <p>Fast enough for jotting down milk in two seconds, smart enough to run your household&rsquo;s weekly cadence.</p>
+          <div class="section-eyebrow" data-i18n="features.eyebrow">Why Tote</div>
+          <h2 data-i18n="features.title">Thoughtful details for everyday shopping</h2>
+          <p data-i18n="features.subtitle">Fast enough for jotting down milk in two seconds, smart enough to run your household&rsquo;s weekly cadence.</p>
         </div>
 
         <div class="features-grid">
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#128197;</div>
-            <h3>Week-by-Week Planning</h3>
-            <p>Plan across This Week, Next Week, and up to 4 weeks ahead. Swipe to defer an item to another week &mdash; for just this occurrence or all future repeats.</p>
+            <h3 data-i18n="features.f1.title">Week-by-Week Planning</h3>
+            <p data-i18n="features.f1.body">Plan across This Week, Next Week, and up to 4 weeks ahead. Swipe to defer an item to another week &mdash; for just this occurrence or all future repeats.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#128257;</div>
-            <h3>Recurring Household Staples</h3>
-            <p>Set items to repeat weekly, every 2&ndash;4 weeks, monthly, quarterly, or on a custom schedule. Checking off an item automatically queues the next cycle.</p>
+            <h3 data-i18n="features.f2.title">Recurring Household Staples</h3>
+            <p data-i18n="features.f2.body">Set items to repeat weekly, every 2&ndash;4 weeks, monthly, quarterly, or on a custom schedule. Checking off an item automatically queues the next cycle.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#128722;</div>
-            <h3>Automatic Aisle Grouping</h3>
-            <p>Items are sorted into 26 store categories in natural walk order &mdash; Produce, Bakery, Dairy, Meat, Pantry, Household, and more &mdash; or customize the aisle order to match your local store.</p>
+            <h3 data-i18n="features.f3.title">Automatic Aisle Grouping</h3>
+            <p data-i18n="features.f3.body">Items are sorted into 26 store categories in natural walk order &mdash; Produce, Bakery, Dairy, Meat, Pantry, Household, and more &mdash; or customize the aisle order to match your local store.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#9729;&#65039;</div>
-            <h3>Private iCloud Family Sharing</h3>
-            <p>Share live lists via Apple&rsquo;s native iCloud sharing with Can Edit or View Only permissions. Invitees join for free, and Tote Pro includes Family Sharing with a single one-time purchase.</p>
+            <h3 data-i18n="features.f4.title">Private iCloud Family Sharing</h3>
+            <p data-i18n="features.f4.body">Share live lists via Apple&rsquo;s native iCloud sharing with Can Edit or View Only permissions. Invitees join for free, and Tote Pro includes Family Sharing with a single one-time purchase.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#127760;</div>
-            <h3>Widgets, Siri &amp; 1-Tap Usuals</h3>
-            <p>Check off groceries from interactive Home Screen widgets, add items with Siri &amp; Shortcuts, tap 1-tap usual suggestions, and type naturally in 7 languages.</p>
+            <h3 data-i18n="features.f5.title">Widgets, Siri &amp; 1-Tap Usuals</h3>
+            <p data-i18n="features.f5.body">Check off groceries from interactive Home Screen widgets, add items with Siri &amp; Shortcuts, tap 1-tap usual suggestions, and type naturally in 7 languages.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon" aria-hidden="true">&#127912;</div>
-            <h3>Tailored to Your Routine</h3>
-            <p>Pick Sunday or Monday week starts, 1&ndash;5 visible weeks, Comfortable or Compact density, 24 regional store icons, custom emoji/monogram icons, and 8 colorful app icons.</p>
+            <h3 data-i18n="features.f6.title">Tailored to Your Routine</h3>
+            <p data-i18n="features.f6.body">Pick Sunday or Monday week starts, 1&ndash;5 visible weeks, Comfortable or Compact density, 24 regional store icons, custom emoji/monogram icons, and 8 colorful app icons.</p>
           </div>
         </div>
       </div>
@@ -189,35 +189,35 @@
     <section id="pricing" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-eyebrow">Simple Pricing</div>
-          <h2>Free for personal lists. One-time upgrade for households.</h2>
-          <p>No subscriptions, no accounts, no ads. Pay once for Tote Pro and share it with your Apple Family.</p>
+          <div class="section-eyebrow" data-i18n="pricing.eyebrow">Simple Pricing</div>
+          <h2 data-i18n="pricing.title">Free for personal lists. One-time upgrade for households.</h2>
+          <p data-i18n="pricing.subtitle">No subscriptions, no accounts, no ads. Pay once for Tote Pro and share it with your Apple Family.</p>
         </div>
 
         <div class="pricing-grid">
           <div class="price-card">
-            <span class="price-tag">Free</span>
-            <h3>Personal Lists</h3>
+            <span class="price-tag" data-i18n="pricing.freeTag">Free</span>
+            <h3 data-i18n="pricing.free.title">Personal Lists</h3>
             <div class="price-amount">$0</div>
-            <p class="price-note">No account or card required</p>
+            <p class="price-note" data-i18n="pricing.noCard">No account or card required</p>
             <ul class="price-list">
-              <li><span class="check-icon">&#10003;</span><span>Up to 2 owned lists &amp; unlimited joined shared lists</span></li>
-              <li><span class="check-icon">&#10003;</span><span>Full weekly planning (1&ndash;5 weeks) &amp; recurring staples</span></li>
-              <li><span class="check-icon">&#10003;</span><span>1-tap usuals, interactive widgets &amp; Siri / Shortcuts</span></li>
-              <li><span class="check-icon">&#10003;</span><span>Personal iCloud sync across iPhone &amp; iPad &middot; 7 languages</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.free.l1">Up to 2 owned lists &amp; unlimited joined shared lists</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.free.l2">Full weekly planning (1&ndash;5 weeks) &amp; recurring staples</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.free.l3">1-tap usuals, interactive widgets &amp; Siri / Shortcuts</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.free.l4">Personal iCloud sync across iPhone &amp; iPad &middot; 7 languages</span></li>
             </ul>
           </div>
 
           <div class="price-card price-card--pro">
-            <span class="price-tag">One-Time Unlock</span>
+            <span class="price-tag" data-i18n="pricing.oneTimeTag">One-Time Unlock</span>
             <h3>Tote Pro</h3>
             <div class="price-amount">$4.99</div>
-            <p class="price-note">One-time purchase &middot; Family Sharing included</p>
+            <p class="price-note" data-i18n="pricing.oneTimeFamily">One-time purchase &middot; Family Sharing included</p>
             <ul class="price-list">
-              <li><span class="check-icon">&#10003;</span><span><strong>Share live iCloud lists</strong> with family or roommates (invitees join free)</span></li>
-              <li><span class="check-icon">&#10003;</span><span><strong>Unlimited lists</strong> with custom aisle ordering &amp; category hiding</span></li>
-              <li><span class="check-icon">&#10003;</span><span>24 regional store icons &amp; custom emoji/monogram list icons</span></li>
-              <li><span class="check-icon">&#10003;</span><span>18 list colors, 20 list icons &amp; 8 colorful app icons</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n-html="pricing.pro.l1"><strong>Share live iCloud lists</strong> with family or roommates (invitees join free)</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n-html="pricing.pro.l2"><strong>Unlimited lists</strong> with custom aisle ordering &amp; category hiding</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.pro.l3">24 regional store icons &amp; custom emoji/monogram list icons</span></li>
+              <li><span class="check-icon">&#10003;</span><span data-i18n="pricing.pro.l4">18 list colors, 20 list icons &amp; 8 colorful app icons</span></li>
             </ul>
           </div>
         </div>
@@ -228,15 +228,15 @@
     <section class="section">
       <div class="container">
         <div class="cta-banner">
-          <h2>Make every grocery trip calmer</h2>
-          <p>Download Tote for iPhone and iPad to plan groceries by week, auto-sort by aisle, and share live lists over iCloud &mdash; with zero accounts or ads.</p>
-          <a class="btn-appstore" href="https://apps.apple.com/us/app/tote-shared-grocery-list/id6850946669" aria-label="Download Tote on the App Store">
+          <h2 data-i18n="cta.title">Make every grocery trip calmer</h2>
+          <p data-i18n="cta.body">Download Tote for iPhone and iPad to plan groceries by week, auto-sort by aisle, and share live lists over iCloud &mdash; with zero accounts or ads.</p>
+          <a class="btn-appstore" href="https://apps.apple.com/us/app/tote-shared-grocery-list/id6850946669" aria-label="Download Tote on the App Store" data-i18n-aria="cta.appstoreAria">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3"/>
             </svg>
             <span class="btn-appstore-text">
-              <span class="btn-appstore-small">Download on the</span>
-              <span class="btn-appstore-large">App Store</span>
+              <span class="btn-appstore-small" data-i18n="appstore.small">Download on the</span>
+              <span class="btn-appstore-large" data-i18n="appstore.large">App Store</span>
             </span>
           </a>
         </div>
@@ -246,15 +246,17 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>&copy; 2027 Tote. All rights reserved.</div>
+      <div data-i18n="footer.copy">&copy; 2027 Tote. All rights reserved.</div>
       <div class="footer-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support &amp; FAQ</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
-        <a href="mailto:glanceiossupport@gmail.com?subject=Tote%20Support">Contact</a>
+        <a href="index.html" data-i18n="footer.home">Home</a>
+        <a href="support.html" data-i18n="footer.support">Support &amp; FAQ</a>
+        <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-i18n="footer.terms">Terms of Use (EULA)</a>
+        <a href="mailto:glanceiossupport@gmail.com?subject=Tote%20Support" data-i18n="footer.contact">Contact</a>
       </div>
     </div>
   </footer>
+  <script src="i18n.js"></script>
+  <script src="../js/app-i18n.js"></script>
 </body>
 </html>
