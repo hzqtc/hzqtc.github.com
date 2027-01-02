@@ -16,7 +16,7 @@ With three or four agents running across different tabs, you have no idea what a
 
 I wanted the tmux top bar to answer all of those questions at a single glance — and nudge me with a macOS notification only when I'm not looking at my terminal. Here is what the final top bar looks like:
 
-![tmux top bar showing all four agy states, quota bars, and system info](/image/tmux-agy-overview.png)
+![tmux top bar showing all four agy states, quota bars, and system info](/img/posts/tmux-agy-overview.png)
 
 <!--more-->
 
@@ -62,7 +62,7 @@ To keep things scannable without clutter, every `agy` window falls into one of f
 
 Here is how a single tab walks through those states while you work in another window:
 
-![tmux top bar transitioning through working, blocked, done, and cleared states](/image/tmux-agy-states.png)
+![tmux top bar transitioning through working, blocked, done, and cleared states](/img/posts/tmux-agy-states.png)
 
 One small detail that prevents false positives: `agy-title.sh` remembers the pane's previous `agent_state` in `@agy_prev_state` and only sets `@agy_done=1` on an explicit `working|tool_use|reviewing → idle` transition while `#{window_active} == 0`. That way, startup (`authenticating → idle`) and repeated `idle` ticks never trigger a bogus green checkmark, and finishing a task in the window you're already looking at doesn't leave a stale badge behind.
 

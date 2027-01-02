@@ -20,7 +20,7 @@ The PDF file used in the experiment has more than 1500 pages. And both programs 
 
 Render time is simply obtain by the `time` command and measured in seconds.
 
-![](/image/poppler_vs_mupdf.png)
+![](/img/posts/poppler_vs_mupdf.png)
 
 The result shows that MuPDF is 95% faster than Poppler at most and 78% faster at average. Poppler uses about 14 seconds to render 100 pages while MuPDF only uses about 8 seconds.
 

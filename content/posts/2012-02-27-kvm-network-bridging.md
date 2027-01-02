@@ -14,7 +14,7 @@ As many other hypervisors, KVM provide several types of networking. KVM use NAT 
 
 In a typical bridged network environment, all guest are connected to a virtual bridge. A host network interface is also connected to the bridge. The packets are forwarded to the guests based on their MAC address, just like any other bridges. In more detai, each guest has a corresponding tap device in the host. These tap devices are both connected to the bridge and the guest, as a network channel.
 
-![](/image/bridge.png)
+![](/img/posts/bridge.png)
 
 Before writing scripts and typing commands, install some tools we need: `ip`, `brctl` and `tunctl`. In ArchLinux, install the following packages:
 

@@ -65,7 +65,7 @@ if __name__ == '__main__':
 
 And I grab some pictures on the internet.
 
-![](/image/image-dupe-samples.png)
+![](/img/posts/image-dupe-samples.png)
 
 They all have different formats, sizes and their pixels are slightly different
 from each other, except `2.png` is an identical copy of `2.jpg`. The comparing

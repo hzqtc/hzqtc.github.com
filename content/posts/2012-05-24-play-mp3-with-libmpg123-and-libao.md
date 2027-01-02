@@ -10,7 +10,7 @@ I'm rewriting some of my python applications using C. One of them plays online m
 
 <!--more-->
 
-![](/image/mp3.png)
+![](/img/posts/mp3.png)
 
 ## Play local files
 

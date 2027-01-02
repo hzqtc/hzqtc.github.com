@@ -10,15 +10,15 @@ Inter-Process Communication (IPC) is a set of methods for exchanging data among 
 
 <!--more-->
 
-![](/image/pipe1.png)
+![](/img/posts/pipe1.png)
 
 Pipe is always used with `fork`, because using pipe within one process is meaningless. In the example, two pipes are created.
 
-![](/image/pipe2.png)
+![](/img/posts/pipe2.png)
 
 After `pipe` and `fork`, both parent process and child process can read and write to both pipes. However, a pipe is unidirectional. If the parent process write the pipe1 and then read from pipe1, it will get the same data written before. And that's why two pipes are created, pipe1 for data flow from parent to child and pipe2 for data flow from child to parent. Unneeded pipe descriptions must be closed.
 
-![](/image/pipe3.png)
+![](/img/posts/pipe3.png)
 
 After that, we use `dup2` to connect *stdin* of the child to pipe1 and *stdout* of the child to pipe2. The pipes are transparent for the child process, it has no idea that it's reading from a pipe and writing to another pipe. Then the parent process can use the two pipes to communicate with the child. In the example program, the child process executes `rev`, which reverse each line it reads from *stdin* and print the result to *stdout*. The parent process passed everything it reads from *stdin* to the child and redirects everything the child prints to *stdout*.
 

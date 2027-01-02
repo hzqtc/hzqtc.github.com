@@ -132,8 +132,8 @@ public class MainActivity extends Activity {
 We add the country name of all locale available on this device into a FlowLayout and see how it
 works:
 
-![](/image/flowlayout_portrait.png)
+![](/img/posts/flowlayout_portrait.png)
 
-![](/image/flowlayout_landscape.png)
+![](/img/posts/flowlayout_landscape.png)
 
 The full code lives on [gist](https://gist.github.com/hzqtc/7940858).
