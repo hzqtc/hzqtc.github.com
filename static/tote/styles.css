@@ -26,6 +26,8 @@
   --summary-callout-border: rgba(22, 163, 74, 0.2);
   --support-box-bg: linear-gradient(135deg, #052e16 0%, #15803d 100%);
   --support-box-shadow: 0 14px 34px rgba(5, 46, 22, 0.2);
+  --price-pro-bg: linear-gradient(160deg, #052e16 0%, #15803d 100%);
+  --price-pro-shadow: 0 20px 44px rgba(5, 46, 22, 0.28);
   --framed-ipad-bg: linear-gradient(140deg, #052e16 0%, #14532d 46%, #15803d 80%, #0d9488 100%);
   --shadow-device: 0 28px 60px rgba(9, 18, 14, 0.34), 0 8px 20px rgba(9, 18, 14, 0.2);
 }

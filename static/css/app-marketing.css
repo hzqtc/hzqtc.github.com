@@ -797,6 +797,10 @@ summary:focus-visible {
   text-align: center;
 }
 
+.page-hero + .section {
+  padding-top: 12px;
+}
+
 .page-hero h1 {
   margin: 0 0 10px;
   font-size: clamp(2rem, 4vw, 2.85rem);
