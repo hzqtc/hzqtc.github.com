@@ -589,16 +589,34 @@ summary:focus-visible {
   margin-bottom: 32px;
 }
 
+.pro-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #b45309;
+  background: rgba(245, 158, 11, 0.16);
+}
+
 .framed-pill {
-  display: inline-block;
-  padding: 5px 12px;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.16);
   border: 1px solid rgba(255, 255, 255, 0.24);
-  font-size: 0.74rem;
+  font-size: 0.7rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  line-height: 1.45;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
+  white-space: nowrap;
   margin-bottom: 12px;
 }
 
@@ -732,13 +750,16 @@ summary:focus-visible {
 }
 
 .price-tag {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
   align-self: flex-start;
-  font-size: 0.76rem;
+  font-size: 0.7rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  line-height: 1.45;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  padding: 4px 10px;
+  white-space: nowrap;
+  padding: 2px 8px;
   border-radius: 999px;
   background: var(--surface-subtle);
   color: var(--ink-secondary);
