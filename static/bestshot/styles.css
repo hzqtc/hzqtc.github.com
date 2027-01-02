@@ -147,7 +147,6 @@
 .rescue-badge {
   display: inline-flex;
   align-items: center;
-  align-self: flex-start;
   padding: 2px 8px;
   border-radius: 999px;
   font-size: 0.7rem;
@@ -156,6 +155,10 @@
   letter-spacing: 0.04em;
   text-transform: uppercase;
   white-space: nowrap;
+}
+
+.rescue-shot-meta > .rescue-badge {
+  align-self: flex-start;
 }
 
 .rescue-badge--purple {
@@ -256,6 +259,7 @@
 .faces-result-badges {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 5px;
 }
 
